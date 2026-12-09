@@ -322,8 +322,9 @@
 
 | Model | Technique | Bugs | Identical answers | File@1 per run | Std. dev. |
 |---|---|---|---|---|---|
-| gemma-4-31b-it | Baseline | 91 | 99% | 40% / 40% / 40% | 0.0 pts |
+| gemma-4-31b-it | Baseline | 154 | 99% | 36% / 36% / 36% | 0.0 pts |
 | qwen3.8-27b | Baseline | 91 | 90% | 54% / 54% / 54% | 0.0 pts |
+| nemotron-3.5-lightning-30b-a3b | Baseline | 154 | 55% | 31% / 29% / 29% | 1.0 pts |
 
 ### Ablations (primary metric)
 

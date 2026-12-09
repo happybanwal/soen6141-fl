@@ -1,0 +1,91 @@
+nohup: ignoring input
+[1/76] Textualize__rich-3838                      google:gemma-4-31b-it            baseline      run2   0.0s
+[2/76] Textualize__rich-3838                      google:gemma-4-31b-it            baseline      run3   0.0s
+[3/76] Textualize__rich-3897                      google:gemma-4-31b-it            baseline      run2   0.0s
+[4/76] Textualize__rich-3897                      google:gemma-4-31b-it            baseline      run3   0.0s
+[5/76] matplotlib__matplotlib-32217               google:gemma-4-31b-it            baseline      run2   0.0s
+[6/76] matplotlib__matplotlib-32217               google:gemma-4-31b-it            baseline      run3   0.0s
+[7/76] matplotlib__matplotlib-31730               google:gemma-4-31b-it            baseline      run2   0.0s
+[8/76] matplotlib__matplotlib-31730               google:gemma-4-31b-it            baseline      run3   0.0s
+[9/76] matplotlib__matplotlib-32127               google:gemma-4-31b-it            baseline      run2   0.0s
+[10/76] matplotlib__matplotlib-32127               google:gemma-4-31b-it            baseline      run3   0.0s
+[11/76] matplotlib__matplotlib-32510               google:gemma-4-31b-it            baseline      run2   0.0s
+[12/76] matplotlib__matplotlib-32510               google:gemma-4-31b-it            baseline      run3   0.0s
+[13/76] pallets__flask-6093                        google:gemma-4-31b-it            baseline      run2   0.0s
+[14/76] pallets__flask-6093                        google:gemma-4-31b-it            baseline      run3   0.0s
+[15/76] pandas-dev__pandas-71158                   google:gemma-4-31b-it            baseline      run2   0.0s
+[16/76] pandas-dev__pandas-71158                   google:gemma-4-31b-it            baseline      run3   0.0s
+[17/76] pandas-dev__pandas-62937                   google:gemma-4-31b-it            baseline      run2  87.6s
+[18/76] pandas-dev__pandas-62937                   google:gemma-4-31b-it            baseline      run3  74.4s
+[19/76] pandas-dev__pandas-71275                   google:gemma-4-31b-it            baseline      run2   0.0s
+[20/76] pandas-dev__pandas-71275                   google:gemma-4-31b-it            baseline      run3   0.0s
+[21/76] pandas-dev__pandas-71743                   google:gemma-4-31b-it            baseline      run2   0.0s
+[22/76] pandas-dev__pandas-71743                   google:gemma-4-31b-it            baseline      run3   0.0s
+[23/76] psf__black-5460                            google:gemma-4-31b-it            baseline      run2   0.0s
+[24/76] psf__black-5460                            google:gemma-4-31b-it            baseline      run3   0.0s
+    google 503, waiting 2s
+[25/76] psf__black-5225                            google:gemma-4-31b-it            baseline      run2 117.6s
+    google 503, waiting 2s
+[26/76] psf__black-5225                            google:gemma-4-31b-it            baseline      run3 186.1s
+[27/76] psf__black-4632                            google:gemma-4-31b-it            baseline      run2 168.9s
+    google 503, waiting 2s
+    google 503, waiting 4s
+[28/76] psf__black-4632                            google:gemma-4-31b-it            baseline      run3 165.2s
+[29/76] psf__black-4730                            google:gemma-4-31b-it            baseline      run2   0.0s
+[30/76] psf__black-4730                            google:gemma-4-31b-it            baseline      run3   0.0s
+[31/76] psf__black-4880                            google:gemma-4-31b-it            baseline      run2 113.9s
+[32/76] psf__black-4880                            google:gemma-4-31b-it            baseline      run3 116.1s
+[33/76] psf__black-5541                            google:gemma-4-31b-it            baseline      run2   0.0s
+[34/76] psf__black-5541                            google:gemma-4-31b-it            baseline      run3   0.0s
+[35/76] pydantic__pydantic-13991                   google:gemma-4-31b-it            baseline      run2   0.0s
+[36/76] pydantic__pydantic-13991                   google:gemma-4-31b-it            baseline      run3   0.0s
+[37/76] pydantic__pydantic-12521                   google:gemma-4-31b-it            baseline      run2   0.0s
+[38/76] pydantic__pydantic-12521                   google:gemma-4-31b-it            baseline      run3   0.0s
+[39/76] pydantic__pydantic-13664                   google:gemma-4-31b-it            baseline      run2  73.5s
+    google 503, waiting 2s
+[40/76] pydantic__pydantic-13664                   google:gemma-4-31b-it            baseline      run3  69.0s
+[41/76] pydantic__pydantic-12813                   google:gemma-4-31b-it            baseline      run2   0.0s
+[42/76] pydantic__pydantic-12813                   google:gemma-4-31b-it            baseline      run3   0.0s
+[43/76] pytest-dev__pytest-13895                   google:gemma-4-31b-it            baseline      run2   0.0s
+[44/76] pytest-dev__pytest-13895                   google:gemma-4-31b-it            baseline      run3   0.0s
+[45/76] pytest-dev__pytest-14456                   google:gemma-4-31b-it            baseline      run2   0.0s
+[46/76] pytest-dev__pytest-14456                   google:gemma-4-31b-it            baseline      run3   0.0s
+[47/76] pytest-dev__pytest-13974                   google:gemma-4-31b-it            baseline      run2   0.0s
+[48/76] pytest-dev__pytest-13974                   google:gemma-4-31b-it            baseline      run3   0.0s
+    google 503, waiting 2s
+    google 503, waiting 4s
+[49/76] pytest-dev__pytest-15172                   google:gemma-4-31b-it            baseline      run2  60.9s
+[50/76] pytest-dev__pytest-15172                   google:gemma-4-31b-it            baseline      run3  47.0s
+[51/76] pytest-dev__pytest-14638                   google:gemma-4-31b-it            baseline      run2   0.0s
+[52/76] pytest-dev__pytest-14638                   google:gemma-4-31b-it            baseline      run3   0.0s
+    google 503, waiting 2s
+[53/76] pytest-dev__pytest-14909                   google:gemma-4-31b-it            baseline      run2  26.1s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+[54/76] pytest-dev__pytest-14909                   google:gemma-4-31b-it            baseline      run3 194.6s
+[55/76] python-poetry__poetry-10395                google:gemma-4-31b-it            baseline      run2  29.6s
+[56/76] python-poetry__poetry-10395                google:gemma-4-31b-it            baseline      run3  41.8s
+[57/76] python-poetry__poetry-10698                google:gemma-4-31b-it            baseline      run2   0.0s
+[58/76] python-poetry__poetry-10698                google:gemma-4-31b-it            baseline      run3   0.0s
+[59/76] python-poetry__poetry-10974                google:gemma-4-31b-it            baseline      run2   0.0s
+[60/76] python-poetry__poetry-10974                google:gemma-4-31b-it            baseline      run3   0.0s
+[61/76] python-poetry__poetry-10590                google:gemma-4-31b-it            baseline      run2   0.0s
+[62/76] python-poetry__poetry-10590                google:gemma-4-31b-it            baseline      run3   0.0s
+[63/76] python-poetry__poetry-10447                google:gemma-4-31b-it            baseline      run2   0.0s
+[64/76] python-poetry__poetry-10447                google:gemma-4-31b-it            baseline      run3   0.0s
+[65/76] scikit-learn__scikit-learn-34312           google:gemma-4-31b-it            baseline      run2   0.0s
+[66/76] scikit-learn__scikit-learn-34312           google:gemma-4-31b-it            baseline      run3   0.0s
+[67/76] scikit-learn__scikit-learn-34822           google:gemma-4-31b-it            baseline      run2   0.0s
+[68/76] scikit-learn__scikit-learn-34822           google:gemma-4-31b-it            baseline      run3   0.0s
+[69/76] sympy__sympy-30710                         google:gemma-4-31b-it            baseline      run2   0.0s
+[70/76] sympy__sympy-30710                         google:gemma-4-31b-it            baseline      run3   0.0s
+[71/76] sympy__sympy-29832                         google:gemma-4-31b-it            baseline      run2   0.0s
+[72/76] sympy__sympy-29832                         google:gemma-4-31b-it            baseline      run3   0.0s
+[73/76] sympy__sympy-30349                         google:gemma-4-31b-it            baseline      run2   0.0s
+[74/76] sympy__sympy-30349                         google:gemma-4-31b-it            baseline      run3   0.0s
+[75/76] sympy__sympy-30617                         google:gemma-4-31b-it            baseline      run2   0.0s
+[76/76] sympy__sympy-30617                         google:gemma-4-31b-it            baseline      run3   0.0s
