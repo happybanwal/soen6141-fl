@@ -1,0 +1,151 @@
+[1/2464] Textualize__rich-3841                      google:gemma-4-31b-it            baseline      run1   0.0s
+[2/2464] Textualize__rich-3841                      google:gemma-4-31b-it            search        run1   0.2s
+[3/2464] Textualize__rich-3841                      google:gemma-4-31b-it            search_paths  run1 141.4s
+[4/2464] Textualize__rich-3841                      google:gemma-4-31b-it            read          run1   0.0s
+[5/2464] Textualize__rich-3841                      google:gemma-4-31b-it            check         run1   0.0s
+[6/2464] Textualize__rich-3841                      google:gemma-4-31b-it            check_nocode  run1   0.0s
+[7/2464] Textualize__rich-3841                      google:gemma-4-31b-it            examples      run1  92.6s
+[8/2464] Textualize__rich-3841                      google:gemma-4-31b-it            search_read   run1   0.2s
+[9/2464] Textualize__rich-3841                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1   0.0s
+[10/2464] Textualize__rich-3841                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search        run1   0.2s
+[11/2464] Textualize__rich-3841                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_paths  run1   0.2s
+[12/2464] Textualize__rich-3841                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b read          run1   0.0s
+[13/2464] Textualize__rich-3841                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b check         run1   0.0s
+[14/2464] Textualize__rich-3841                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b check_nocode  run1   0.0s
+[15/2464] Textualize__rich-3841                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b examples      run1  41.6s
+[16/2464] Textualize__rich-3841                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[17/2464] Textualize__rich-3838                      google:gemma-4-31b-it            baseline      run1   0.0s
+[18/2464] Textualize__rich-3838                      google:gemma-4-31b-it            search        run1   0.2s
+[19/2464] Textualize__rich-3838                      google:gemma-4-31b-it            search_paths  run1   0.2s
+[20/2464] Textualize__rich-3838                      google:gemma-4-31b-it            read          run1   0.0s
+[21/2464] Textualize__rich-3838                      google:gemma-4-31b-it            check         run1  94.0s
+[22/2464] Textualize__rich-3838                      google:gemma-4-31b-it            check_nocode  run1 130.8s
+    google 503, waiting 2s
+[23/2464] Textualize__rich-3838                      google:gemma-4-31b-it            examples      run1 166.8s
+[24/2464] Textualize__rich-3838                      google:gemma-4-31b-it            search_read   run1   0.2s
+[25/2464] Textualize__rich-3838                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1   0.0s
+[26/2464] Textualize__rich-3838                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search        run1   0.2s
+[27/2464] Textualize__rich-3838                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_paths  run1   0.2s
+[28/2464] Textualize__rich-3838                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b read          run1   0.0s
+[29/2464] Textualize__rich-3838                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b check         run1   0.0s
+[30/2464] Textualize__rich-3838                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b check_nocode  run1   0.0s
+[31/2464] Textualize__rich-3838                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b examples      run1  32.6s
+[32/2464] Textualize__rich-3838                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[33/2464] Textualize__rich-4038                      google:gemma-4-31b-it            baseline      run1   0.0s
+[34/2464] Textualize__rich-4038                      google:gemma-4-31b-it            search        run1   0.2s
+[35/2464] Textualize__rich-4038                      google:gemma-4-31b-it            search_paths  run1   0.2s
+[36/2464] Textualize__rich-4038                      google:gemma-4-31b-it            read          run1   0.0s
+[37/2464] Textualize__rich-4038                      google:gemma-4-31b-it            check         run1   0.0s
+[38/2464] Textualize__rich-4038                      google:gemma-4-31b-it            check_nocode  run1   0.0s
+[39/2464] Textualize__rich-4038                      google:gemma-4-31b-it            examples      run1  28.0s
+[40/2464] Textualize__rich-4038                      google:gemma-4-31b-it            search_read   run1   0.2s
+[41/2464] Textualize__rich-4038                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1   0.0s
+[42/2464] Textualize__rich-4038                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search        run1   0.2s
+[43/2464] Textualize__rich-4038                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_paths  run1   0.2s
+[44/2464] Textualize__rich-4038                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b read          run1   0.0s
+[45/2464] Textualize__rich-4038                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b check         run1   0.0s
+[46/2464] Textualize__rich-4038                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b check_nocode  run1   0.0s
+[47/2464] Textualize__rich-4038                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b examples      run1  28.4s
+[48/2464] Textualize__rich-4038                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[49/2464] Textualize__rich-3740                      google:gemma-4-31b-it            baseline      run1   0.0s
+[50/2464] Textualize__rich-3740                      google:gemma-4-31b-it            search        run1   0.2s
+[51/2464] Textualize__rich-3740                      google:gemma-4-31b-it            search_paths  run1   0.2s
+[52/2464] Textualize__rich-3740                      google:gemma-4-31b-it            read          run1   0.0s
+[53/2464] Textualize__rich-3740                      google:gemma-4-31b-it            check         run1   0.0s
+[54/2464] Textualize__rich-3740                      google:gemma-4-31b-it            check_nocode  run1   0.0s
+[55/2464] Textualize__rich-3740                      google:gemma-4-31b-it            examples      run1   0.0s
+[56/2464] Textualize__rich-3740                      google:gemma-4-31b-it            search_read   run1   0.2s
+[57/2464] Textualize__rich-3740                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1   0.0s
+[58/2464] Textualize__rich-3740                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search        run1   0.2s
+[59/2464] Textualize__rich-3740                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_paths  run1  47.4s
+[60/2464] Textualize__rich-3740                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b read          run1   0.0s
+[61/2464] Textualize__rich-3740                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b check         run1   0.0s
+[62/2464] Textualize__rich-3740                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b check_nocode  run1   0.0s
+[63/2464] Textualize__rich-3740                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b examples      run1   0.0s
+[64/2464] Textualize__rich-3740                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[65/2464] Textualize__rich-3943                      google:gemma-4-31b-it            baseline      run1   0.0s
+[66/2464] Textualize__rich-3943                      google:gemma-4-31b-it            search        run1   0.2s
+[67/2464] Textualize__rich-3943                      google:gemma-4-31b-it            search_paths  run1   0.2s
+[68/2464] Textualize__rich-3943                      google:gemma-4-31b-it            read          run1  58.2s
+[69/2464] Textualize__rich-3943                      google:gemma-4-31b-it            check         run1   0.0s
+[70/2464] Textualize__rich-3943                      google:gemma-4-31b-it            check_nocode  run1   0.0s
+[71/2464] Textualize__rich-3943                      google:gemma-4-31b-it            examples      run1 126.9s
+    google 503, waiting 2s
+    google 503, waiting 4s
+[72/2464] Textualize__rich-3943                      google:gemma-4-31b-it            search_read   run1 189.7s
+[73/2464] Textualize__rich-3943                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1   0.0s
+[74/2464] Textualize__rich-3943                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search        run1   0.2s
+[75/2464] Textualize__rich-3943                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_paths  run1   0.2s
+[76/2464] Textualize__rich-3943                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b read          run1   0.0s
+[77/2464] Textualize__rich-3943                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b check         run1   0.0s
+[78/2464] Textualize__rich-3943                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b check_nocode  run1   0.0s
+[79/2464] Textualize__rich-3943                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b examples      run1  55.4s
+[80/2464] Textualize__rich-3943                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  42.8s
+[81/2464] Textualize__rich-3727                      google:gemma-4-31b-it            baseline      run1   0.0s
+[82/2464] Textualize__rich-3727                      google:gemma-4-31b-it            search        run1   0.2s
+    google 503, waiting 2s
+[83/2464] Textualize__rich-3727                      google:gemma-4-31b-it            search_paths  run1  74.1s
+[84/2464] Textualize__rich-3727                      google:gemma-4-31b-it            read          run1   0.0s
+Traceback (most recent call last):
+  File "/home/happy/Desktop/soen6141-fl/fl_run.py", line 413, in <module>
+    main()
+    ~~~~^^
+  File "/home/happy/Desktop/soen6141-fl/fl_run.py", line 409, in main
+    Runner(ap.parse_args()).main()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/happy/Desktop/soen6141-fl/fl_run.py", line 381, in main
+    self.run_one(inst, spec, technique, run)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/happy/Desktop/soen6141-fl/fl_run.py", line 319, in run_one
+    res2, _ = self.call(spec, prompt, inst, technique, run, 2)
+              ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/happy/Desktop/soen6141-fl/fl_run.py", line 206, in call
+    r = llm.call(spec, prompt, max_tokens=self.args.max_tokens)
+  File "/home/happy/Desktop/soen6141-fl/llm.py", line 86, in call
+    r = requests.post(base + "/chat/completions", headers=headers, json=payload, timeout=240)
+  File "/usr/lib/python3/dist-packages/requests/api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+  File "/usr/lib/python3/dist-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/usr/lib/python3/dist-packages/requests/sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+  File "/usr/lib/python3/dist-packages/requests/adapters.py", line 667, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 705, in urlopen
+    httplib_response = self._make_request(
+        conn,
+    ...<5 lines>...
+        chunked=chunked,
+    )
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 451, in _make_request
+    six.raise_from(e, None)
+    ~~~~~~~~~~~~~~^^^^^^^^^
+  File "<string>", line 3, in raise_from
+  File "/usr/lib/python3/dist-packages/urllib3/connectionpool.py", line 446, in _make_request
+    httplib_response = conn.getresponse()
+  File "/usr/lib/python3.13/http/client.py", line 1450, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.13/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+KeyboardInterrupt
