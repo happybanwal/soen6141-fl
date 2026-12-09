@@ -1,0 +1,46 @@
+{
+  "since": "2025-01-01",
+  "max_files": 3,
+  "per_repo": {
+    "Textualize/rich": {
+      "prs_screened": 64,
+      "drop:no_linked_issue": 40,
+      "accepted": 17,
+      "drop:issue_before_cutoff": 2,
+      "drop:no_src_py_changes": 2,
+      "drop:multiple_linked_issues": 2,
+      "drop:too_many_src_files": 1
+    },
+    "pydantic/pydantic": {
+      "prs_screened": 600,
+      "drop:linked_item_is_pr": 169,
+      "drop:multiple_linked_issues": 128,
+      "drop:no_linked_issue": 260,
+      "drop:no_src_py_changes": 13,
+      "accepted": 26,
+      "drop:issue_before_cutoff": 4
+    },
+    "pytest-dev/pytest": {
+      "prs_screened": 600,
+      "drop:no_linked_issue": 411,
+      "accepted": 68,
+      "drop:issue_before_cutoff": 61,
+      "drop:no_src_py_changes": 21,
+      "drop:too_many_src_files": 4,
+      "drop:multiple_linked_issues": 12,
+      "drop:duplicate_issue": 19,
+      "drop:linked_item_is_pr": 4
+    },
+    "psf/black": {
+      "prs_screened": 527,
+      "drop:no_linked_issue": 366,
+      "drop:issue_before_cutoff": 67,
+      "drop:multiple_linked_issues": 27,
+      "accepted": 45,
+      "drop:too_many_src_files": 4,
+      "drop:no_src_py_changes": 14,
+      "drop:linked_item_is_pr": 3,
+      "drop:duplicate_issue": 1
+    }
+  }
+}

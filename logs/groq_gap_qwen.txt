@@ -1,0 +1,241 @@
+[1/182] Textualize__rich-3841                      groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[2/182] Textualize__rich-3841                      groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[3/182] Textualize__rich-3838                      groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[4/182] Textualize__rich-3838                      groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[5/182] Textualize__rich-4038                      groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[6/182] Textualize__rich-4038                      groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[7/182] Textualize__rich-3740                      groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[8/182] Textualize__rich-3740                      groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[9/182] Textualize__rich-3943                      groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[10/182] Textualize__rich-3943                      groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[11/182] Textualize__rich-3727                      groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[12/182] Textualize__rich-3727                      groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[13/182] Textualize__rich-3881                      groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[14/182] Textualize__rich-3881                      groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[15/182] Textualize__rich-3897                      groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[16/182] Textualize__rich-3897                      groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[17/182] Textualize__rich-4041                      groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[18/182] Textualize__rich-4041                      groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[19/182] Textualize__rich-3796                      groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[20/182] Textualize__rich-3796                      groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[21/182] Textualize__rich-3871                      groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[22/182] Textualize__rich-3871                      groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[23/182] matplotlib__matplotlib-32454               groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[24/182] matplotlib__matplotlib-32454               groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[25/182] matplotlib__matplotlib-32143               groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[26/182] matplotlib__matplotlib-32143               groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[27/182] matplotlib__matplotlib-31971               groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[28/182] matplotlib__matplotlib-31971               groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[29/182] matplotlib__matplotlib-32222               groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[30/182] matplotlib__matplotlib-32222               groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[31/182] matplotlib__matplotlib-31730               groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[32/182] matplotlib__matplotlib-31730               groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[33/182] matplotlib__matplotlib-32327               groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[34/182] matplotlib__matplotlib-32327               groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[35/182] matplotlib__matplotlib-31962               groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[36/182] matplotlib__matplotlib-31962               groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[37/182] matplotlib__matplotlib-32510               groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[38/182] matplotlib__matplotlib-32510               groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[39/182] pallets__flask-5774                        groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[40/182] pallets__flask-5774                        groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[41/182] pallets__flask-6093                        groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[42/182] pallets__flask-6093                        groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[43/182] pallets__flask-5786                        groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[44/182] pallets__flask-5786                        groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[45/182] pallets__flask-5729                        groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[46/182] pallets__flask-5729                        groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[47/182] pandas-dev__pandas-71158                   groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[48/182] pandas-dev__pandas-71158                   groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[49/182] pandas-dev__pandas-62682                   groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[50/182] pandas-dev__pandas-62682                   groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[51/182] pandas-dev__pandas-71189                   groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[52/182] pandas-dev__pandas-71189                   groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[53/182] pandas-dev__pandas-71159                   groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[54/182] pandas-dev__pandas-71159                   groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[55/182] pandas-dev__pandas-71288                   groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[56/182] pandas-dev__pandas-71288                   groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[57/182] pandas-dev__pandas-71275                   groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[58/182] pandas-dev__pandas-71275                   groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[59/182] pandas-dev__pandas-71276                   groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[60/182] pandas-dev__pandas-71276                   groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[61/182] pandas-dev__pandas-62051                   groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[62/182] pandas-dev__pandas-62051                   groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[63/182] psf__black-5460                            groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[64/182] psf__black-5460                            groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[65/182] psf__black-5397                            groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[66/182] psf__black-5397                            groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[67/182] psf__black-5328                            groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[68/182] psf__black-5328                            groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[69/182] psf__black-4625                            groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[70/182] psf__black-4625                            groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[71/182] psf__black-4730                            groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[72/182] psf__black-4730                            groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[73/182] psf__black-4642                            groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[74/182] psf__black-4642                            groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[75/182] psf__black-5541                            groq:qwen/qwen3.8-27b            baseline      run2   0.4s
+[76/182] psf__black-5541                            groq:qwen/qwen3.8-27b            baseline      run3   2.5s
+[77/182] psf__black-5187                            groq:qwen/qwen3.8-27b            baseline      run2   2.1s
+[78/182] psf__black-5187                            groq:qwen/qwen3.8-27b            baseline      run3   3.1s
+[79/182] psf__black-4740                            groq:qwen/qwen3.8-27b            baseline      run2   2.5s
+[80/182] psf__black-4740                            groq:qwen/qwen3.8-27b            baseline      run3   3.0s
+[81/182] psf__black-4629                            groq:qwen/qwen3.8-27b            baseline      run2   2.2s
+[82/182] psf__black-4629                            groq:qwen/qwen3.8-27b            baseline      run3   2.7s
+[83/182] psf__black-4733                            groq:qwen/qwen3.8-27b            baseline      run2   2.4s
+    groq 429, waiting 8s
+[84/182] psf__black-4733                            groq:qwen/qwen3.8-27b            baseline      run3  11.7s
+[85/182] psf__black-5474                            groq:qwen/qwen3.8-27b            baseline      run2   2.0s
+    groq 429, waiting 4s
+[86/182] psf__black-5474                            groq:qwen/qwen3.8-27b            baseline      run3   8.3s
+    groq 429, waiting 10s
+[87/182] pydantic__pydantic-13115                   groq:qwen/qwen3.8-27b            baseline      run2  13.3s
+    groq 429, waiting 10s
+[88/182] pydantic__pydantic-13115                   groq:qwen/qwen3.8-27b            baseline      run3  13.7s
+    groq 429, waiting 1s
+[89/182] pydantic__pydantic-12543                   groq:qwen/qwen3.8-27b            baseline      run2   4.7s
+    groq 429, waiting 8s
+[90/182] pydantic__pydantic-12543                   groq:qwen/qwen3.8-27b            baseline      run3  12.0s
+    groq 429, waiting 15s
+[91/182] pydantic__pydantic-13991                   groq:qwen/qwen3.8-27b            baseline      run2  18.0s
+    groq 429, waiting 15s
+[92/182] pydantic__pydantic-13991                   groq:qwen/qwen3.8-27b            baseline      run3  18.6s
+[93/182] pydantic__pydantic-12492                   groq:qwen/qwen3.8-27b            baseline      run2   2.3s
+    groq 429, waiting 6s
+[94/182] pydantic__pydantic-12492                   groq:qwen/qwen3.8-27b            baseline      run3   9.6s
+    groq 429, waiting 13s
+[95/182] pydantic__pydantic-12521                   groq:qwen/qwen3.8-27b            baseline      run2  17.3s
+    groq 429, waiting 13s
+[96/182] pydantic__pydantic-12521                   groq:qwen/qwen3.8-27b            baseline      run3  16.2s
+    groq 429, waiting 13s
+[97/182] pydantic__pydantic-12812                   groq:qwen/qwen3.8-27b            baseline      run2  16.3s
+    groq 429, waiting 14s
+[98/182] pydantic__pydantic-12812                   groq:qwen/qwen3.8-27b            baseline      run3  18.0s
+    groq 429, waiting 10s
+[99/182] pydantic__pydantic-12813                   groq:qwen/qwen3.8-27b            baseline      run2  13.4s
+    groq 429, waiting 10s
+[100/182] pydantic__pydantic-12813                   groq:qwen/qwen3.8-27b            baseline      run3  13.5s
+    groq 429, waiting 12s
+[101/182] pydantic__pydantic-11454                   groq:qwen/qwen3.8-27b            baseline      run2  15.6s
+    groq 429, waiting 13s
+[102/182] pydantic__pydantic-11454                   groq:qwen/qwen3.8-27b            baseline      run3  16.4s
+    groq 429, waiting 14s
+[103/182] pydantic__pydantic-13450                   groq:qwen/qwen3.8-27b            baseline      run2  17.7s
+    groq 429, waiting 14s
+[104/182] pydantic__pydantic-13450                   groq:qwen/qwen3.8-27b            baseline      run3  19.0s
+    groq 429, waiting 16s
+[105/182] pydantic__pydantic-12754                   groq:qwen/qwen3.8-27b            baseline      run2  18.7s
+    groq 429, waiting 16s
+[106/182] pydantic__pydantic-12754                   groq:qwen/qwen3.8-27b            baseline      run3  19.2s
+    groq 429, waiting 14s
+[107/182] pydantic__pydantic-13716                   groq:qwen/qwen3.8-27b            baseline      run2  17.4s
+    groq 429, waiting 15s
+[108/182] pydantic__pydantic-13716                   groq:qwen/qwen3.8-27b            baseline      run3  18.8s
+    groq 429, waiting 10s
+[109/182] pydantic__pydantic-12446                   groq:qwen/qwen3.8-27b            baseline      run2  13.5s
+    groq 429, waiting 10s
+[110/182] pydantic__pydantic-12446                   groq:qwen/qwen3.8-27b            baseline      run3  14.4s
+    groq 429, waiting 18s
+[111/182] pytest-dev__pytest-14161                   groq:qwen/qwen3.8-27b            baseline      run2  20.7s
+    groq 429, waiting 17s
+[112/182] pytest-dev__pytest-14161                   groq:qwen/qwen3.8-27b            baseline      run3  20.5s
+    groq 429, waiting 7s
+[113/182] pytest-dev__pytest-13895                   groq:qwen/qwen3.8-27b            baseline      run2  11.2s
+    groq 429, waiting 7s
+[114/182] pytest-dev__pytest-13895                   groq:qwen/qwen3.8-27b            baseline      run3  10.0s
+    groq 429, waiting 19s
+[115/182] pytest-dev__pytest-14700                   groq:qwen/qwen3.8-27b            baseline      run2  23.4s
+    groq 429, waiting 18s
+[116/182] pytest-dev__pytest-14700                   groq:qwen/qwen3.8-27b            baseline      run3  20.9s
+    groq 429, waiting 6s
+[117/182] pytest-dev__pytest-14456                   groq:qwen/qwen3.8-27b            baseline      run2   9.3s
+    groq 429, waiting 5s
+[118/182] pytest-dev__pytest-14456                   groq:qwen/qwen3.8-27b            baseline      run3   8.5s
+    groq 429, waiting 7s
+[119/182] pytest-dev__pytest-13974                   groq:qwen/qwen3.8-27b            baseline      run2  11.0s
+    groq 429, waiting 7s
+[120/182] pytest-dev__pytest-13974                   groq:qwen/qwen3.8-27b            baseline      run3  11.0s
+    groq 429, waiting 11s
+[121/182] pytest-dev__pytest-14619                   groq:qwen/qwen3.8-27b            baseline      run2  14.2s
+    groq 429, waiting 11s
+[122/182] pytest-dev__pytest-14619                   groq:qwen/qwen3.8-27b            baseline      run3  17.3s
+    groq 429, waiting 6s
+[123/182] pytest-dev__pytest-14638                   groq:qwen/qwen3.8-27b            baseline      run2   8.4s
+    groq 429, waiting 7s
+[124/182] pytest-dev__pytest-14638                   groq:qwen/qwen3.8-27b            baseline      run3   9.7s
+    groq 429, waiting 9s
+[125/182] pytest-dev__pytest-14637                   groq:qwen/qwen3.8-27b            baseline      run2  12.5s
+    groq 429, waiting 9s
+[126/182] pytest-dev__pytest-14637                   groq:qwen/qwen3.8-27b            baseline      run3  12.7s
+    groq 429, waiting 17s
+[127/182] pytest-dev__pytest-13910                   groq:qwen/qwen3.8-27b            baseline      run2  20.7s
+    groq 429, waiting 17s
+[128/182] pytest-dev__pytest-13910                   groq:qwen/qwen3.8-27b            baseline      run3  20.5s
+    groq 429, waiting 8s
+[129/182] pytest-dev__pytest-14492                   groq:qwen/qwen3.8-27b            baseline      run2  11.6s
+    groq 429, waiting 7s
+[130/182] pytest-dev__pytest-14492                   groq:qwen/qwen3.8-27b            baseline      run3  11.3s
+    groq 429, waiting 4s
+[131/182] pytest-dev__pytest-13885                   groq:qwen/qwen3.8-27b            baseline      run2   7.0s
+    groq 429, waiting 5s
+[132/182] pytest-dev__pytest-13885                   groq:qwen/qwen3.8-27b            baseline      run3   9.1s
+    groq 429, waiting 10s
+[133/182] pytest-dev__pytest-15005                   groq:qwen/qwen3.8-27b            baseline      run2  12.9s
+    groq 429, waiting 9s
+[134/182] pytest-dev__pytest-15005                   groq:qwen/qwen3.8-27b            baseline      run3  13.3s
+[135/182] python-poetry__poetry-10658                groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[136/182] python-poetry__poetry-10658                groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+    groq 429, waiting 24s
+[137/182] python-poetry__poetry-10702                groq:qwen/qwen3.8-27b            baseline      run2  27.7s
+    groq 429, waiting 24s
+[138/182] python-poetry__poetry-10702                groq:qwen/qwen3.8-27b            baseline      run3  27.5s
+[139/182] python-poetry__poetry-10602                groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[140/182] python-poetry__poetry-10602                groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+    groq 429, waiting 17s
+[141/182] python-poetry__poetry-10698                groq:qwen/qwen3.8-27b            baseline      run2  20.4s
+    groq 429, waiting 18s
+[142/182] python-poetry__poetry-10698                groq:qwen/qwen3.8-27b            baseline      run3  21.7s
+    groq 429, waiting 21s
+[143/182] python-poetry__poetry-10590                groq:qwen/qwen3.8-27b            baseline      run2  24.1s
+    groq 429, waiting 21s
+[144/182] python-poetry__poetry-10590                groq:qwen/qwen3.8-27b            baseline      run3  24.5s
+    groq 429, waiting 20s
+[145/182] python-poetry__poetry-10423                groq:qwen/qwen3.8-27b            baseline      run2  24.7s
+    groq 429, waiting 20s
+[146/182] python-poetry__poetry-10423                groq:qwen/qwen3.8-27b            baseline      run3  22.8s
+    groq 429, waiting 6s
+[147/182] python-poetry__poetry-10179                groq:qwen/qwen3.8-27b            baseline      run2   9.5s
+    groq 429, waiting 24s
+[148/182] python-poetry__poetry-10179                groq:qwen/qwen3.8-27b            baseline      run3  27.6s
+[149/182] python-poetry__poetry-10814                groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[150/182] python-poetry__poetry-10814                groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[151/182] scikit-learn__scikit-learn-35139           groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[152/182] scikit-learn__scikit-learn-35139           groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[153/182] scikit-learn__scikit-learn-31030           groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[154/182] scikit-learn__scikit-learn-31030           groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[155/182] scikit-learn__scikit-learn-34307           groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[156/182] scikit-learn__scikit-learn-34307           groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[157/182] scikit-learn__scikit-learn-35038           groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[158/182] scikit-learn__scikit-learn-35038           groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[159/182] scikit-learn__scikit-learn-34816           groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[160/182] scikit-learn__scikit-learn-34816           groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[161/182] scikit-learn__scikit-learn-33822           groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[162/182] scikit-learn__scikit-learn-33822           groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[163/182] scikit-learn__scikit-learn-34483           groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[164/182] scikit-learn__scikit-learn-34483           groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[165/182] scikit-learn__scikit-learn-34312           groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[166/182] scikit-learn__scikit-learn-34312           groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[167/182] sympy__sympy-30652                         groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[168/182] sympy__sympy-30652                         groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[169/182] sympy__sympy-29758                         groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[170/182] sympy__sympy-29758                         groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[171/182] sympy__sympy-30349                         groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[172/182] sympy__sympy-30349                         groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[173/182] sympy__sympy-30665                         groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[174/182] sympy__sympy-30665                         groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[175/182] sympy__sympy-30617                         groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[176/182] sympy__sympy-30617                         groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[177/182] sympy__sympy-30071                         groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[178/182] sympy__sympy-30071                         groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[179/182] sympy__sympy-30778                         groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[180/182] sympy__sympy-30778                         groq:qwen/qwen3.8-27b            baseline      run3   0.0s
+[181/182] sympy__sympy-30644                         groq:qwen/qwen3.8-27b            baseline      run2   0.0s
+[182/182] sympy__sympy-30644                         groq:qwen/qwen3.8-27b            baseline      run3   0.0s

@@ -1,0 +1,1 @@
+{"model": "groq:openai/gpt-oss-20b", "run": 1, "prompt_sha256": "502cafd1da7fc89115b8a0727310e72efa5121f9ca7a11877a174f552a8368f8", "response": "{\"name\": \"repo_browser.open_file\", \"arguments\": {\"path\":\"src/_pytest/faulthandler.py\",\"line_start\":1,\"line_end\":200}\n}", "usage": {}, "error": "tool_use_failed", "attempts": 3, "wall": 33.69}

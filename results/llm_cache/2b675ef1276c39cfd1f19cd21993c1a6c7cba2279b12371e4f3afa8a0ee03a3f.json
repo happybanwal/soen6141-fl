@@ -1,0 +1,1 @@
+{"model": "groq:qwen/qwen3.8-27b", "run": 2, "prompt_sha256": "2b675ef1276c39cfd1f19cd21993c1a6c7cba2279b12371e4f3afa8a0ee03a3f", "response": "", "usage": {}, "error": "too_large", "attempts": 1, "wall": 2.06}

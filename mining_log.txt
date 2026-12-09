@@ -1,0 +1,206 @@
+== Textualize/rich
+  + PR #4077 -> issue #4041 ['rich/file_proxy.py']
+  + PR #4079 -> issue #4038 ['rich/markdown.py']
+  + PR #4075 -> issue #3740 ['rich/console.py']
+  + PR #3941 -> issue #3784 ['rich/console.py']
+  + PR #3775 -> issue #3706 ['rich/progress.py']
+  + PR #3934 -> issue #3796 ['rich/live.py', 'rich/live_render.py']
+  + PR #3944 -> issue #3943 ['rich/cells.py']
+  + PR #3938 -> issue #3838 ['rich/console.py', 'rich/segment.py']
+  + PR #3939 -> issue #3888 ['rich/highlighter.py']
+  + PR #3937 -> issue #3841 ['rich/text.py']
+  + PR #3882 -> issue #3881 ['rich/prompt.py']
+  + PR #3935 -> issue #3871 ['rich/table.py']
+  + PR #3930 -> issue #3897 ['rich/__main__.py', 'rich/cells.py']
+  + PR #3782 -> issue #3727 ['rich/syntax.py']
+  + PR #3783 -> issue #3644 ['rich/live.py']
+  + PR #3731 -> issue #3729 ['rich/logging.py']
+  + PR #3610 -> issue #3609 ['rich/panel.py']
+== pydantic/pydantic
+  + PR #14027 -> issue #11454 ['pydantic/mypy.py']
+  + PR #13994 -> issue #13991 ['pydantic/_internal/_generics.py']
+  + PR #13871 -> issue #13867 ['pydantic/_internal/_fields.py']
+  + PR #13859 -> issue #13857 ['pydantic/_internal/_generate_schema.py']
+  + PR #13717 -> issue #13716 ['pydantic/json_schema.py']
+  + PR #13714 -> issue #13713 ['pydantic/json_schema.py']
+  + PR #13665 -> issue #13664 ['pydantic/json_schema.py']
+  + PR #13632 -> issue #13631 ['pydantic/json_schema.py']
+  + PR #13452 -> issue #13450 ['pydantic/experimental/pipeline.py']
+  + PR #13326 -> issue #13318 ['pydantic/_internal/_generate_schema.py']
+  + PR #13149 -> issue #13148 ['pydantic/mypy.py']
+  + PR #13087 -> issue #13077 ['pydantic/main.py']
+  + PR #13146 -> issue #13115 ['pydantic/mypy.py']
+  + PR #12907 -> issue #12300 ['pydantic-core/python/pydantic_core/core_schema.py', 'pydantic/_internal/_known_annotated_metadata.py', 'pydantic/types.py']
+  + PR #12879 -> issue #12031 ['pydantic/mypy.py']
+  + PR #12816 -> issue #12813 ['pydantic/main.py']
+  + PR #12846 -> issue #12845 ['pydantic/experimental/pipeline.py']
+  + PR #12494 -> issue #12492 ['pydantic/json_schema.py']
+  + PR #12815 -> issue #12812 ['pydantic/json_schema.py']
+  + PR #12760 -> issue #12754 ['pydantic/json_schema.py']
+  + PR #12689 -> issue #12446 ['pydantic/_internal/_model_construction.py', 'pydantic/main.py', 'pydantic/plugin/_schema_validator.py']
+  + PR #12680 -> issue #12605 ['pydantic/_internal/_discriminated_union.py']
+  + PR #12679 -> issue #12543 ['pydantic/root_model.py']
+  + PR #12522 -> issue #12521 ['pydantic/_internal/_utils.py']
+  + PR #12579 -> issue #12576 ['pydantic/errors.py']
+  + PR #12537 -> issue #12100 ['pydantic/_internal/_generics.py']
+== pytest-dev/pytest
+  + PR #15255 -> issue #15254 ['src/_pytest/tmpdir.py']
+  + PR #15173 -> issue #15172 ['src/_pytest/_io/pprint.py']
+  + PR #15193 -> issue #13431 ['src/_pytest/mark/structures.py', 'src/pytest/__init__.py']
+  + PR #15133 -> issue #15132 ['src/_pytest/faulthandler.py']
+  + PR #14670 -> issue #14412 ['src/_pytest/terminal.py']
+  + PR #14447 -> issue #14445 ['src/_pytest/assertion/rewrite.py']
+  + PR #13745 -> issue #13564 ['src/_pytest/fixtures.py', 'src/_pytest/legacypath.py']
+  + PR #14645 -> issue #14635 ['src/_pytest/main.py']
+  + PR #15006 -> issue #15005 ['src/_pytest/approx.py', 'src/_pytest/warning_types.py', 'src/pytest/__init__.py']
+  + PR #14865 -> issue #14864 ['src/_pytest/pathlib.py']
+  + PR #14978 -> issue #14619 ['src/_pytest/mark/structures.py']
+  + PR #15044 -> issue #15043 ['src/_pytest/cacheprovider.py']
+  + PR #15053 -> issue #15052 ['src/_pytest/compat.py']
+  + PR #14984 -> issue #14942 ['src/_pytest/fixtures.py']
+  + PR #14910 -> issue #14909 ['src/_pytest/monkeypatch.py']
+  + PR #14954 -> issue #14953 ['src/_pytest/main.py', 'src/_pytest/terminal.py']
+  + PR #14694 -> issue #14683 ['src/_pytest/fixtures.py']
+  + PR #14284 -> issue #14189 ['src/_pytest/logging.py']
+  + PR #14649 -> issue #14036 ['src/_pytest/_code/code.py']
+  + PR #14811 -> issue #14808 ['src/_pytest/config/__init__.py', 'src/_pytest/deprecated.py']
+  + PR #14838 -> issue #13369 ['src/_pytest/pytester.py']
+  + PR #14829 -> issue #14828 ['src/_pytest/_code/code.py']
+  + PR #14833 -> issue #13354 ['src/_pytest/nodes.py']
+  + PR #14692 -> issue #14675 ['src/_pytest/assertion/__init__.py', 'src/_pytest/assertion/_typing.py', 'src/_pytest/assertion/truncate.py']
+  + PR #14730 -> issue #14724 ['src/_pytest/terminal.py']
+  + PR #14702 -> issue #14700 ['src/_pytest/doctest.py']
+  + PR #14639 -> issue #14637 ['src/_pytest/assertion/compare_text.py']
+  + PR #14646 -> issue #14638 ['src/_pytest/config/findpaths.py']
+  + PR #14624 -> issue #14608 ['src/_pytest/config/__init__.py']
+  + PR #14612 -> issue #14606 ['src/_pytest/mark/structures.py']
+  + PR #13976 -> issue #13974 ['src/_pytest/fixtures.py', 'src/_pytest/python.py']
+  + PR #14540 -> issue #14533 ['src/_pytest/doctest.py', 'src/_pytest/fixtures.py']
+  + PR #14566 -> issue #14513 ['src/_pytest/fixtures.py']
+  + PR #14480 -> issue #14456 ['src/_pytest/python_api.py']
+  + PR #14535 -> issue #14492 ['src/_pytest/_code/code.py']
+  + PR #14532 -> issue #14483 ['src/_pytest/junitxml.py']
+  + PR #14205 -> issue #13784 ['src/_pytest/capture.py']
+  + PR #14210 -> issue #13885 ['src/_pytest/unittest.py']
+  + PR #14080 -> issue #14396 ['src/_pytest/pytester.py']
+  + PR #14209 -> issue #14161 ['src/_pytest/monkeypatch.py']
+  + PR #14504 -> issue #14461 ['src/_pytest/assertion/util.py']
+  + PR #14226 -> issue #14214 ['src/_pytest/raises.py']
+  + PR #14478 -> issue #14474 ['src/_pytest/mark/expression.py']
+  + PR #14466 -> issue #14462 ['src/_pytest/python_api.py']
+  + PR #14460 -> issue #14434 ['src/_pytest/deprecated.py', 'src/_pytest/pastebin.py']
+  + PR #14449 -> issue #14442 ['src/_pytest/config/__init__.py']
+  + PR #14369 -> issue #14248 ['src/_pytest/fixtures.py']
+  + PR #14418 -> issue #14377 ['src/_pytest/assertion/__init__.py', 'src/_pytest/assertion/util.py']
+  + PR #14422 -> issue #13484 ['src/_pytest/config/__init__.py']
+  + PR #14420 -> issue #14389 ['src/_pytest/raises.py']
+  + PR #14246 -> issue #14234 ['src/_pytest/mark/structures.py']
+  + PR #14393 -> issue #14392 ['src/_pytest/raises.py']
+  + PR #14407 -> issue #14381 ['src/_pytest/config/__init__.py']
+  + PR #14372 -> issue #14371 ['src/_pytest/config/__init__.py', 'src/_pytest/main.py', 'src/_pytest/terminal.py']
+  + PR #14193 -> issue #13503 ['src/_pytest/_io/pprint.py', 'src/_pytest/_io/saferepr.py', 'src/_pytest/pytester_assertions.py']
+  + PR #14299 -> issue #13893 ['src/_pytest/warning_types.py', 'src/_pytest/warnings.py', 'src/pytest/__init__.py']
+  + PR #14199 -> issue #14195 ['src/_pytest/unittest.py']
+  + PR #14074 -> issue #13634 ['src/_pytest/config/__init__.py']
+  + PR #14045 -> issue #13734 ['src/_pytest/_code/code.py']
+  + PR #14024 -> issue #14023 ['src/_pytest/terminal.py']
+  + PR #13962 -> issue #13904 ['src/_pytest/tmpdir.py']
+  + PR #13955 -> issue #13946 ['src/_pytest/config/__init__.py', 'src/_pytest/deprecated.py']
+  + PR #13912 -> issue #13895 ['src/_pytest/unittest.py']
+  + PR #13927 -> issue #13910 ['src/_pytest/config/argparsing.py']
+  + PR #13924 -> issue #13917 ['src/_pytest/debugging.py', 'src/_pytest/runner.py']
+  + PR #13914 -> issue #13896 ['src/_pytest/terminal.py']
+  + PR #13868 -> issue #13865 ['src/_pytest/terminal.py']
+  + PR #13818 -> issue #13816 ['src/_pytest/python_api.py']
+== psf/black
+  + PR #5533 -> issue #5536 ['src/black/linegen.py', 'src/black/lines.py', 'src/black/nodes.py']
+  + PR #5542 -> issue #5541 ['src/black/concurrency.py']
+  + PR #5530 -> issue #5529 ['src/black/__init__.py']
+  + PR #5568 -> issue #5567 ['src/black/__init__.py']
+  + PR #5492 -> issue #5488 ['src/black/linegen.py']
+  + PR #5487 -> issue #5486 ['src/black/__init__.py']
+  + PR #5476 -> issue #5474 ['src/black/__init__.py']
+  + PR #5461 -> issue #5460 ['src/black/strings.py']
+  + PR #5471 -> issue #5470 ['src/black/files.py']
+  + PR #5464 -> issue #5463 ['src/black/comments.py']
+  + PR #5401 -> issue #5397 ['src/black/comments.py']
+  + PR #5329 -> issue #5328 ['src/black/trans.py']
+  + PR #5414 -> issue #5214 ['src/blib2to3/pytree.py']
+  + PR #5381 -> issue #5378 ['src/black/handle_ipynb_magics.py']
+  + PR #5238 -> issue #5225 ['src/black/lines.py', 'src/black/mode.py']
+  + PR #4764 -> issue #4762 ['src/black/lines.py', 'src/black/mode.py', 'src/blib2to3/pgen2/parse.py']
+  + PR #5244 -> issue #5243 ['src/black/nodes.py']
+  + PR #5211 -> issue #5210 ['src/black/concurrency.py']
+  + PR #5212 -> issue #5209 ['src/black/__init__.py']
+  + PR #5189 -> issue #5187 ['src/black/comments.py', 'src/black/linegen.py']
+  + PR #5139 -> issue #5138 ['src/black/comments.py']
+  + PR #5130 -> issue #4733 ['src/black/linegen.py']
+  + PR #4903 -> issue #4730 ['src/black/comments.py']
+  + PR #4865 -> issue #4725 ['src/black/linegen.py', 'src/black/mode.py', 'src/blib2to3/pgen2/tokenize.py']
+  + PR #4777 -> issue #4740 ['src/black/linegen.py', 'src/black/mode.py']
+  + PR #4720 -> issue #4678 ['src/black/__init__.py', 'src/black/linegen.py', 'src/black/mode.py']
+  + PR #4800 -> issue #4783 ['src/black/comments.py']
+  + PR #4930 -> issue #4823 ['src/black/concurrency.py']
+  + PR #4983 -> issue #4980 ['src/black/__init__.py']
+  + PR #4964 -> issue #4963 ['src/black/__init__.py']
+  + PR #4888 -> issue #4880 ['src/black/lines.py']
+  + PR #4958 -> issue #4944 ['src/black/__init__.py', 'src/black/files.py']
+  + PR #4856 -> issue #4841 ['src/black/comments.py', 'src/black/linegen.py']
+  + PR #4845 -> issue #4843 ['src/black/comments.py', 'src/black/linegen.py']
+  + PR #4803 -> issue #4802 ['src/black/__init__.py', 'src/black/concurrency.py']
+  + PR #4610 -> issue #4609 ['src/black/__init__.py']
+  + PR #4684 -> issue #4647 ['src/black/linegen.py']
+  + PR #4670 -> issue #4669 ['src/black/ranges.py']
+  + PR #4680 -> issue #4677 ['src/black/trans.py']
+  + PR #4676 -> issue #4672 ['src/blib2to3/pgen2/tokenize.py']
+  + PR #4646 -> issue #4642 ['src/black/linegen.py', 'src/black/nodes.py']
+  + PR #4634 -> issue #4632 ['src/black/linegen.py', 'src/black/nodes.py']
+  + PR #4635 -> issue #4631 ['src/black/comments.py']
+  + PR #4630 -> issue #4629 ['src/black/linegen.py']
+  + PR #4628 -> issue #4625 ['src/black/parsing.py']
+{
+  "since": "2025-01-01",
+  "max_files": 3,
+  "per_repo": {
+    "Textualize/rich": {
+      "prs_screened": 64,
+      "drop:no_linked_issue": 40,
+      "accepted": 17,
+      "drop:issue_before_cutoff": 2,
+      "drop:no_src_py_changes": 2,
+      "drop:multiple_linked_issues": 2,
+      "drop:too_many_src_files": 1
+    },
+    "pydantic/pydantic": {
+      "prs_screened": 600,
+      "drop:linked_item_is_pr": 169,
+      "drop:multiple_linked_issues": 128,
+      "drop:no_linked_issue": 260,
+      "drop:no_src_py_changes": 13,
+      "accepted": 26,
+      "drop:issue_before_cutoff": 4
+    },
+    "pytest-dev/pytest": {
+      "prs_screened": 600,
+      "drop:no_linked_issue": 411,
+      "accepted": 68,
+      "drop:issue_before_cutoff": 61,
+      "drop:no_src_py_changes": 21,
+      "drop:too_many_src_files": 4,
+      "drop:multiple_linked_issues": 12,
+      "drop:duplicate_issue": 19,
+      "drop:linked_item_is_pr": 4
+    },
+    "psf/black": {
+      "prs_screened": 527,
+      "drop:no_linked_issue": 366,
+      "drop:issue_before_cutoff": 67,
+      "drop:multiple_linked_issues": 27,
+      "accepted": 45,
+      "drop:too_many_src_files": 4,
+      "drop:no_src_py_changes": 14,
+      "drop:linked_item_is_pr": 3,
+      "drop:duplicate_issue": 1
+    }
+  }
+}

@@ -1,0 +1,219 @@
+== pandas-dev/pandas
+  + PR #71744 -> issue #71743 ['pandas/core/arrays/arrow/array.py']
+  + PR #71517 -> issue #66263 ['pandas/core/indexes/range.py']
+  + PR #71500 -> issue #69153 ['pandas/core/arrays/masked.py', 'pandas/core/dtypes/base.py']
+  + PR #71498 -> issue #68459 ['pandas/_testing/asserters.py']
+  + PR #71493 -> issue #71275 ['pandas/io/xml.py']
+  + PR #71488 -> issue #71276 ['pandas/io/pytables.py']
+  + PR #71486 -> issue #70256 ['pandas/core/indexing.py']
+  + PR #71457 -> issue #71288 ['pandas/core/indexes/interval.py']
+  + PR #71442 -> issue #71418 ['pandas/io/parsers/readers.py']
+  + PR #71383 -> issue #63901 ['pandas/core/arrays/_arrow_string_mixins.py']
+  + PR #71377 -> issue #71298 ['pandas/io/parsers/readers.py']
+  + PR #71261 -> issue #62601 ['pandas/core/resample.py']
+  + PR #71232 -> issue #71159 ['pandas/core/generic.py']
+  + PR #71231 -> issue #62937 ['pandas/core/window/rolling.py']
+  + PR #71222 -> issue #71189 ['pandas/core/interchange/from_dataframe.py']
+  + PR #71179 -> issue #71158 ['pandas/io/parsers/readers.py']
+  + PR #71178 -> issue #71173 ['pandas/__init__.py', 'pandas/_libs/__init__.py']
+  + PR #71175 -> issue #71055 ['pandas/core/generic.py']
+  + PR #71171 -> issue #64979 ['pandas/io/formats/xml.py', 'pandas/io/xml.py']
+  + PR #71135 -> issue #62682 ['pandas/core/arrays/arrow/array.py']
+  + PR #71129 -> issue #71128 ['pandas/io/pytables.py']
+  + PR #71110 -> issue #71109 ['pandas/core/arraylike.py']
+  + PR #71065 -> issue #66378 ['pandas/io/excel/_base.py', 'pandas/io/parsers/readers.py']
+  + PR #71054 -> issue #71043 ['pandas/core/arrays/base.py']
+  + PR #71040 -> issue #71022 ['pandas/core/indexes/base.py']
+  + PR #70961 -> issue #62051 ['pandas/core/dtypes/common.py']
+== scikit-learn/scikit-learn
+  + PR #35185 -> issue #35139 ['sklearn/preprocessing/_target_encoder.py']
+  + PR #35110 -> issue #33401 ['sklearn/linear_model/_glm/glm.py', 'sklearn/linear_model/_logistic.py']
+  + PR #35042 -> issue #35038 ['sklearn/model_selection/__init__.py']
+  + PR #35020 -> issue #34992 ['sklearn/linear_model/_ransac.py']
+  + PR #34928 -> issue #34926 ['sklearn/inspection/_partial_dependence.py', 'sklearn/inspection/_plot/partial_dependence.py', 'sklearn/utils/stats.py']
+  + PR #34922 -> issue #34900 ['sklearn/preprocessing/_data.py']
+  + PR #34861 -> issue #34822 ['sklearn/preprocessing/_encoders.py']
+  + PR #34821 -> issue #34816 ['sklearn/callback/_scoring_monitor.py']
+  + PR #34787 -> issue #34639 ['maint_tools/update_tracking_issue.py']
+  + PR #34779 -> issue #33822 ['sklearn/utils/_array_api.py']
+  + PR #34657 -> issue #34170 ['sklearn/linear_model/_ridge.py']
+  + PR #34632 -> issue #34621 ['sklearn/utils/_testing.py']
+  + PR #34614 -> issue #34608 ['sklearn/utils/_testing.py']
+  + PR #34594 -> issue #34578 ['sklearn/tree/_classes.py']
+  + PR #34544 -> issue #34537 ['sklearn/_min_dependencies.py']
+  + PR #34524 -> issue #34521 ['sklearn/utils/_testing.py']
+  + PR #34519 -> issue #34511 ['sklearn/ensemble/_gb.py']
+  + PR #34508 -> issue #34505 ['sklearn/utils/_mask.py']
+  + PR #34493 -> issue #34483 ['sklearn/decomposition/_base.py', 'sklearn/utils/_test_common/instance_generator.py']
+  + PR #34402 -> issue #34401 ['sklearn/linear_model/_ridge.py']
+  + PR #34399 -> issue #31030 ['sklearn/cluster/_dbscan.py']
+  + PR #34386 -> issue #34385 ['sklearn/utils/_encode.py', 'sklearn/utils/_missing.py']
+  + PR #34380 -> issue #34307 ['sklearn/utils/_array_api.py']
+  + PR #34378 -> issue #34311 ['sklearn/utils/estimator_checks.py']
+  + PR #34355 -> issue #34354 ['sklearn/ensemble/_weight_boosting.py']
+  + PR #34352 -> issue #34315 ['sklearn/metrics/pairwise.py']
+  + PR #34313 -> issue #34312 ['sklearn/_loss/link.py', 'sklearn/calibration.py']
+== sympy/sympy
+  + PR #30892 -> issue #28459 ['sympy/solvers/pde.py']
+  + PR #30827 -> issue #30790 ['sympy/geometry/line.py', 'sympy/geometry/plane.py']
+  + PR #30808 -> issue #30804 ['sympy/core/mul.py']
+  + PR #30780 -> issue #30759 ['sympy/matrices/inverse.py']
+  + PR #30779 -> issue #30778 ['sympy/geometry/plane.py']
+  + PR #30771 -> issue #30770 ['sympy/discrete/convolutions.py']
+  + PR #30748 -> issue #30742 ['sympy/polys/specialpolys.py']
+  + PR #30716 -> issue #30652 ['sympy/functions/special/hyper.py']
+  + PR #30711 -> issue #30710 ['sympy/polys/ring_series.py']
+  + PR #30706 -> issue #30705 ['sympy/polys/ring_series.py']
+  + PR #30699 -> issue #30698 ['sympy/polys/puiseux.py', 'sympy/polys/ring_series.py']
+  + PR #30682 -> issue #30677 ['sympy/integrals/manualintegrate.py']
+  + PR #30680 -> issue #30675 ['sympy/polys/euclidtools.py', 'sympy/polys/rings.py']
+  + PR #30667 -> issue #30665 ['sympy/core/power.py']
+  + PR #30646 -> issue #30644 ['sympy/solvers/ode/lie_group.py']
+  + PR #30642 -> issue #30617 ['sympy/core/relational.py']
+  + PR #30590 -> issue #30588 ['sympy/functions/elementary/hyperbolic.py', 'sympy/functions/elementary/trigonometric.py']
+  + PR #30575 -> issue #29832 ['sympy/core/mul.py']
+  + PR #30569 -> issue #30568 ['sympy/series/gruntz.py']
+  + PR #30525 -> issue #30524 ['sympy/calculus/util.py']
+  + PR #30514 -> issue #30507 ['sympy/printing/fortran.py']
+  + PR #30480 -> issue #30257 ['sympy/__init__.py']
+  + PR #30471 -> issue #28244 ['sympy/interactive/printing.py']
+  + PR #30454 -> issue #30335 ['sympy/functions/elementary/hyperbolic.py']
+  + PR #30396 -> issue #30395 ['sympy/printing/pycode.py', 'sympy/tensor/array/expressions/from_indexed_to_array.py']
+  + PR #30392 -> issue #30387 ['sympy/tensor/array/expressions/array_expressions.py', 'sympy/tensor/array/expressions/from_array_to_matrix.py']
+  + PR #30353 -> issue #30352 ['sympy/functions/special/error_functions.py']
+  + PR #30350 -> issue #30349 ['sympy/functions/special/bessel.py']
+  + PR #30331 -> issue #30330 ['sympy/polys/subresultants_qq_zz.py']
+  + PR #30276 -> issue #30269 ['sympy/tensor/array/expressions/__init__.py', 'sympy/tensor/array/expressions/array_expressions.py', 'sympy/tensor/array/expressions/from_array_to_matrix.py']
+  + PR #30275 -> issue #30268 ['sympy/tensor/array/expressions/array_expressions.py']
+  + PR #30274 -> issue #30271 ['sympy/printing/latex.py', 'sympy/printing/pretty/pretty.py']
+  + PR #30273 -> issue #30272 ['sympy/matrices/expressions/kronecker.py']
+  + PR #30079 -> issue #30071 ['sympy/integrals/manualintegrate.py']
+  + PR #29988 -> issue #29910 ['sympy/integrals/manualintegrate.py']
+  + PR #29916 -> issue #29849 ['sympy/concrete/products.py']
+  + PR #29774 -> issue #29758 ['sympy/matrices/expressions/matmul.py']
+== python-poetry/poetry
+  + PR #11175 -> issue #11174 ['src/poetry/console/commands/source/add.py']
+  + PR #11131 -> issue #11130 ['src/poetry/installation/chooser.py']
+  + PR #11037 -> issue #11036 ['src/poetry/utils/helpers.py']
+  + PR #11008 -> issue #10965 ['src/poetry/puzzle/solver.py']
+  + PR #10987 -> issue #10314 ['src/poetry/puzzle/provider.py']
+  + PR #10982 -> issue #10425 ['src/poetry/console/commands/show.py']
+  + PR #10975 -> issue #10974 ['src/poetry/console/commands/init.py']
+  + PR #10973 -> issue #10481 ['src/poetry/masonry/builders/editable.py']
+  + PR #10943 -> issue #10447 ['src/poetry/puzzle/provider.py']
+  + PR #10941 -> issue #10226 ['src/poetry/utils/env/env_manager.py', 'src/poetry/utils/env/python/exceptions.py']
+  + PR #10917 -> issue #10830 ['src/poetry/installation/executor.py']
+  + PR #10916 -> issue #10423 ['src/poetry/console/commands/env/activate.py']
+  + PR #10908 -> issue #10179 ['src/poetry/console/commands/add.py']
+  + PR #10816 -> issue #10814 ['src/poetry/utils/authenticator.py']
+  + PR #10784 -> issue #10770 ['src/poetry/utils/env/env_manager.py', 'src/poetry/utils/env/python/manager.py']
+  + PR #10769 -> issue #10760 ['src/poetry/console/commands/publish.py']
+  + PR #10736 -> issue #10664 ['src/poetry/masonry/builders/editable.py']
+  + PR #10721 -> issue #10422 ['src/poetry/console/commands/update.py']
+  + PR #10720 -> issue #10702 ['src/poetry/packages/locker.py']
+  + PR #10719 -> issue #10658 ['src/poetry/vcs/git/backend.py']
+  + PR #10716 -> issue #10395 ['src/poetry/console/commands/env/activate.py']
+  + PR #10699 -> issue #10698 ['src/poetry/puzzle/provider.py']
+  + PR #10653 -> issue #10590 ['src/poetry/console/commands/remove.py']
+  + PR #10636 -> issue #10632 ['src/poetry/console/commands/add.py']
+  + PR #10622 -> issue #10617 ['src/poetry/config/config.py', 'src/poetry/installation/installer.py']
+  + PR #10621 -> issue #10598 ['src/poetry/packages/locker.py']
+  + PR #10603 -> issue #10602 ['src/poetry/publishing/uploader.py']
+  + PR #10593 -> issue #10582 ['src/poetry/factory.py']
+  + PR #10588 -> issue #10559 ['src/poetry/console/commands/debug/info.py']
+  + PR #10587 -> issue #10586 ['src/poetry/console/commands/remove.py']
+  + PR #10585 -> issue #10584 ['src/poetry/installation/chooser.py']
+  + PR #10560 -> issue #10553 ['src/poetry/console/commands/self/show/__init__.py']
+  + PR #10488 -> issue #10434 ['src/poetry/puzzle/provider.py']
+  + PR #10487 -> issue #10451 ['src/poetry/console/commands/show.py']
+  + PR #10431 -> issue #10429 ['src/poetry/console/commands/init.py', 'src/poetry/console/commands/new.py']
+== pallets/flask
+  + PR #6096 -> issue #6093 ['src/flask/app.py', 'src/flask/testing.py']
+  + PR #5917 -> issue #5916 ['src/flask/sansio/app.py']
+  + PR #5899 -> issue #5816 ['src/flask/app.py', 'src/flask/sansio/app.py']
+  + PR #5898 -> issue #5895 ['src/flask/helpers.py', 'src/flask/sansio/app.py']
+  + PR #5818 -> issue #5815 ['src/flask/app.py', 'src/flask/ctx.py', 'src/flask/templating.py']
+  + PR #5799 -> issue #5774 ['src/flask/helpers.py']
+  + PR #5797 -> issue #5786 ['src/flask/testing.py']
+  + PR #5777 -> issue #5776 ['src/flask/helpers.py']
+  + PR #5736 -> issue #5729 ['src/flask/sansio/app.py', 'src/flask/sansio/blueprints.py']
+  + PR #5700 -> issue #5691 ['src/flask/__init__.py']
+== matplotlib/matplotlib
+  + PR #32519 -> issue #32510 ['lib/matplotlib/axes/_axes.py']
+  + PR #32455 -> issue #32454 ['lib/matplotlib/backends/backend_qt.py']
+  + PR #32415 -> issue #31971 ['lib/matplotlib/gridspec.py']
+  + PR #32380 -> issue #31730 ['lib/matplotlib/image.py']
+  + PR #32349 -> issue #32327 ['lib/matplotlib/widgets.py']
+  + PR #32311 -> issue #32174 ['lib/matplotlib/backends/backend_mixed.py']
+  + PR #32306 -> issue #32127 ['lib/mpl_toolkits/mplot3d/art3d.py']
+  + PR #32296 -> issue #30622 ['lib/matplotlib/animation.py']
+  + PR #32275 -> issue #32240 ['lib/matplotlib/image.py']
+  + PR #32225 -> issue #32222 ['lib/matplotlib/widgets.py']
+  + PR #32221 -> issue #32217 ['lib/matplotlib/backends/backend_qt.py']
+  + PR #32158 -> issue #32143 ['lib/matplotlib/backends/backend_wx.py']
+  + PR #32150 -> issue #32133 ['lib/matplotlib/lines.py']
+  + PR #32147 -> issue #32105 ['lib/matplotlib/_mathtext.py']
+  + PR #32062 -> issue #31962 ['lib/matplotlib/_type1font.py']
+  + PR #32049 -> issue #32004 ['galleries/users_explain/colors/colors.py']
+{
+  "since": "2025-01-01",
+  "until": "2026-10-31",
+  "max_files": 3,
+  "per_repo": {
+    "pandas-dev/pandas": {
+      "prs_screened": 300,
+      "drop:issue_before_cutoff": 143,
+      "drop:no_linked_issue": 119,
+      "accepted": 26,
+      "drop:multiple_linked_issues": 4,
+      "drop:no_src_py_changes": 7,
+      "drop:too_many_src_files": 1
+    },
+    "scikit-learn/scikit-learn": {
+      "prs_screened": 300,
+      "drop:no_linked_issue": 186,
+      "drop:no_src_py_changes": 14,
+      "drop:multiple_linked_issues": 21,
+      "accepted": 27,
+      "drop:linked_item_is_pr": 50,
+      "drop:issue_before_cutoff": 2
+    },
+    "sympy/sympy": {
+      "prs_screened": 300,
+      "drop:no_linked_issue": 39,
+      "drop:linked_item_is_pr": 131,
+      "accepted": 37,
+      "drop:multiple_linked_issues": 66,
+      "drop:issue_before_cutoff": 15,
+      "drop:no_src_py_changes": 8,
+      "drop:too_many_src_files": 4
+    },
+    "python-poetry/poetry": {
+      "prs_screened": 300,
+      "drop:no_linked_issue": 216,
+      "accepted": 35,
+      "drop:issue_not_found": 1,
+      "drop:issue_before_cutoff": 21,
+      "drop:no_src_py_changes": 18,
+      "drop:linked_item_is_pr": 3,
+      "drop:multiple_linked_issues": 3,
+      "drop:too_many_src_files": 3
+    },
+    "pallets/flask": {
+      "prs_screened": 45,
+      "drop:no_linked_issue": 25,
+      "drop:issue_before_cutoff": 3,
+      "accepted": 10,
+      "drop:no_src_py_changes": 7
+    },
+    "matplotlib/matplotlib": {
+      "prs_screened": 300,
+      "drop:no_linked_issue": 173,
+      "drop:multiple_linked_issues": 15,
+      "drop:issue_before_cutoff": 2,
+      "drop:no_src_py_changes": 10,
+      "accepted": 16,
+      "drop:issue_not_found": 84
+    }
+  }
+}

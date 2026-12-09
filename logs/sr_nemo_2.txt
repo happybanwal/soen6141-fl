@@ -1,0 +1,59 @@
+nohup: ignoring input
+  ERROR Textualize__rich-3841 search_read: RuntimeError: git checkout --quiet --force 05a6b9b17a7c778756187f15d6d4bf693db6345f failed: fatal: Unable to create '/home/happy/Desktop/soen6141-fl/repos/Textualize__rich/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git pr
+[1/51] Textualize__rich-3841                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.0s
+[2/51] Textualize__rich-3740                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  47.1s
+    network error (ReadTimeout), retrying
+    network error (ReadTimeout), retrying
+[3/51] Textualize__rich-3897                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1 602.7s
+[4/51] Textualize__rich-4041                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[5/51] matplotlib__matplotlib-32454               nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   1.0s
+[6/51] matplotlib__matplotlib-31971               nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  27.9s
+[7/51] matplotlib__matplotlib-32217               nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.9s
+[8/51] matplotlib__matplotlib-32133               nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   1.4s
+[9/51] pallets__flask-5774                        nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.1s
+[10/51] pandas-dev__pandas-71173                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  34.3s
+[11/51] pandas-dev__pandas-62937                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   1.9s
+[12/51] pandas-dev__pandas-71022                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  14.1s
+[13/51] pandas-dev__pandas-71276                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  15.8s
+[14/51] pandas-dev__pandas-71743                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  18.8s
+[15/51] pandas-dev__pandas-62051                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   1.8s
+[16/51] psf__black-5378                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.5s
+[17/51] psf__black-4880                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.4s
+[18/51] psf__black-5541                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  17.7s
+[19/51] psf__black-5187                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.5s
+[20/51] psf__black-4669                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  35.7s
+[21/51] psf__black-4629                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.5s
+[22/51] psf__black-4733                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.6s
+[23/51] psf__black-5474                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  20.5s
+[24/51] pydantic__pydantic-13115                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  23.8s
+[25/51] pydantic__pydantic-12492                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   1.0s
+[26/51] pydantic__pydantic-13664                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.6s
+[27/51] pydantic__pydantic-12754                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  18.9s
+[28/51] pydantic__pydantic-13857                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.5s
+[29/51] pytest-dev__pytest-13904                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.4s
+[30/51] pytest-dev__pytest-14700                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  31.8s
+[31/51] pytest-dev__pytest-13974                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.3s
+[32/51] pytest-dev__pytest-14619                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  29.5s
+[33/51] pytest-dev__pytest-13865                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  37.6s
+[34/51] pytest-dev__pytest-14392                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.4s
+[35/51] pytest-dev__pytest-14909                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.4s
+[36/51] pytest-dev__pytest-15132                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.4s
+[37/51] python-poetry__poetry-10702                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[38/51] python-poetry__poetry-10584                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[39/51] python-poetry__poetry-10632                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[40/51] python-poetry__poetry-10974                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.3s
+[41/51] python-poetry__poetry-10447                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  24.0s
+[42/51] python-poetry__poetry-10423                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  20.6s
+[43/51] python-poetry__poetry-10226                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[44/51] scikit-learn__scikit-learn-34307           nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  11.1s
+[45/51] scikit-learn__scikit-learn-35038           nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  21.4s
+[46/51] scikit-learn__scikit-learn-34639           nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  24.6s
+[47/51] sympy__sympy-30710                         nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  33.0s
+[48/51] sympy__sympy-29832                         nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   2.8s
+[49/51] sympy__sympy-30507                         nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   2.7s
+[50/51] sympy__sympy-30330                         nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  16.2s
+[51/51] sympy__sympy-30644                         nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  31.7s

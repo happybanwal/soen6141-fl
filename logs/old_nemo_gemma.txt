@@ -1,0 +1,148 @@
+nohup: ignoring input
+[1/64] Textualize__rich-3057                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  26.2s
+[2/64] Textualize__rich-3057                      google:gemma-4-31b-it            baseline      run1  72.6s
+[3/64] Textualize__rich-2215                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  19.7s
+[4/64] Textualize__rich-2215                      google:gemma-4-31b-it            baseline      run1  84.3s
+[5/64] Textualize__rich-2333                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  18.3s
+    google 503, waiting 2s
+[6/64] Textualize__rich-2333                      google:gemma-4-31b-it            baseline      run1 147.8s
+[7/64] Textualize__rich-3115                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  20.1s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+[8/64] Textualize__rich-3115                      google:gemma-4-31b-it            baseline      run1 225.1s
+[9/64] Textualize__rich-2269                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  26.6s
+[10/64] Textualize__rich-2269                      google:gemma-4-31b-it            baseline      run1 139.5s
+[11/64] Textualize__rich-2821                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  15.2s
+    google 503, waiting 2s
+[12/64] Textualize__rich-2821                      google:gemma-4-31b-it            baseline      run1  76.1s
+[13/64] Textualize__rich-2400                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  19.8s
+[14/64] Textualize__rich-2400                      google:gemma-4-31b-it            baseline      run1  77.7s
+[15/64] Textualize__rich-2171                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  22.5s
+    google 503, waiting 2s
+    google 503, waiting 4s
+[16/64] Textualize__rich-2171                      google:gemma-4-31b-it            baseline      run1 183.4s
+[17/64] psf__black-4116                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  28.5s
+[18/64] psf__black-4116                            google:gemma-4-31b-it            baseline      run1 123.1s
+[19/64] psf__black-3496                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  25.2s
+[20/64] psf__black-3496                            google:gemma-4-31b-it            baseline      run1 142.2s
+[21/64] psf__black-3638                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  20.9s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    network error (ReadTimeout), retrying
+    google 503, waiting 32s
+    google 503, waiting 64s
+[22/64] psf__black-3638                            google:gemma-4-31b-it            baseline      run1 8222.7s
+[23/64] psf__black-4027                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  31.2s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+[24/64] psf__black-4027                            google:gemma-4-31b-it            baseline      run1 153.7s
+[25/64] psf__black-3018                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  27.0s
+    google 503, waiting 2s
+[26/64] psf__black-3018                            google:gemma-4-31b-it            baseline      run1 178.7s
+[27/64] psf__black-4018                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  18.8s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+[28/64] psf__black-4018                            google:gemma-4-31b-it            baseline      run1 325.4s
+[29/64] psf__black-3826                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  30.2s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+[30/64] psf__black-3826                            google:gemma-4-31b-it            baseline      run1 475.6s
+[31/64] psf__black-3676                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  17.4s
+    google 503, waiting 2s
+[32/64] psf__black-3676                            google:gemma-4-31b-it            baseline      run1 143.1s
+[33/64] pydantic__pydantic-7895                    nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  23.8s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+[34/64] pydantic__pydantic-7895                    google:gemma-4-31b-it            baseline      run1 289.1s
+[35/64] pydantic__pydantic-7784                    nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  13.3s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+[36/64] pydantic__pydantic-7784                    google:gemma-4-31b-it            baseline      run1 299.2s
+[37/64] pydantic__pydantic-7091                    nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  32.4s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+[38/64] pydantic__pydantic-7091                    google:gemma-4-31b-it            baseline      run1 171.8s
+[39/64] pydantic__pydantic-7781                    nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  35.1s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+[40/64] pydantic__pydantic-7781                    google:gemma-4-31b-it            baseline      run1 220.4s
+[41/64] pydantic__pydantic-8245                    nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  15.7s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+[42/64] pydantic__pydantic-8245                    google:gemma-4-31b-it            baseline      run1 176.4s
+[43/64] pydantic__pydantic-7770                    nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  19.6s
+[44/64] pydantic__pydantic-7770                    google:gemma-4-31b-it            baseline      run1  89.0s
+[45/64] pydantic__pydantic-8153                    nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  27.5s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+[46/64] pydantic__pydantic-8153                    google:gemma-4-31b-it            baseline      run1 191.2s
+[47/64] pydantic__pydantic-8175                    nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  64.3s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+[48/64] pydantic__pydantic-8175                    google:gemma-4-31b-it            baseline      run1 216.1s
+[49/64] pytest-dev__pytest-11710                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  23.8s
+    google 503, waiting 2s
+[50/64] pytest-dev__pytest-11710                   google:gemma-4-31b-it            baseline      run1 134.8s
+[51/64] pytest-dev__pytest-11237                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  37.6s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+[52/64] pytest-dev__pytest-11237                   google:gemma-4-31b-it            baseline      run1 194.0s
+[53/64] pytest-dev__pytest-11417                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  30.0s
+    google 503, waiting 2s
+[54/64] pytest-dev__pytest-11417                   google:gemma-4-31b-it            baseline      run1 173.9s
+[55/64] pytest-dev__pytest-11306                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  24.7s
+[56/64] pytest-dev__pytest-11306                   google:gemma-4-31b-it            baseline      run1  85.6s
+[57/64] pytest-dev__pytest-11239                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  14.6s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+[58/64] pytest-dev__pytest-11239                   google:gemma-4-31b-it            baseline      run1 512.6s
+[59/64] pytest-dev__pytest-11282                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  15.0s
+    google 503, waiting 2s
+[60/64] pytest-dev__pytest-11282                   google:gemma-4-31b-it            baseline      run1 103.5s
+[61/64] pytest-dev__pytest-11394                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  15.4s
+[62/64] pytest-dev__pytest-11394                   google:gemma-4-31b-it            baseline      run1 145.2s
+[63/64] pytest-dev__pytest-11572                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b baseline      run1  14.8s
+[64/64] pytest-dev__pytest-11572                   google:gemma-4-31b-it            baseline      run1  78.4s

@@ -1,0 +1,94 @@
+nohup: ignoring input
+  ERROR Textualize__rich-3943 search_read: RuntimeError: git checkout --quiet --force 36fe3f7ca9becca4777861d5e6e625f5a4a37545 failed: fatal: Unable to create '/home/happy/Desktop/soen6141-fl/repos/Textualize__rich/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git pr
+[1/51] Textualize__rich-3943                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.0s
+  ERROR Textualize__rich-3796 search_read: RuntimeError: git checkout --quiet --force 6764b24739b580c0c32ff5ef0b971ed4cfcf4f75 failed: fatal: Unable to create '/home/happy/Desktop/soen6141-fl/repos/Textualize__rich/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git pr
+[2/51] Textualize__rich-3796                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.0s
+  ERROR Textualize__rich-3871 search_read: RuntimeError: git checkout --quiet --force fe55a131c2780fa856464ad04d7d6dc8a1079b72 failed: fatal: Unable to create '/home/happy/Desktop/soen6141-fl/repos/Textualize__rich/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git pr
+[3/51] Textualize__rich-3871                      nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.0s
+  ERROR matplotlib__matplotlib-32143 search_read: RuntimeError: git checkout --quiet --force 4f746106634ea5d24402a34a9be8ca53e290b95a failed: fatal: Unable to create '/home/happy/Desktop/soen6141-fl/repos/matplotlib__matplotlib/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a 
+[4/51] matplotlib__matplotlib-32143               nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.0s
+  ERROR matplotlib__matplotlib-32222 search_read: RuntimeError: git checkout --quiet --force 855008e51a87de96b0eda014df9af25d4206c3b2 failed: fatal: Unable to create '/home/happy/Desktop/soen6141-fl/repos/matplotlib__matplotlib/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a 
+[5/51] matplotlib__matplotlib-32222               nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.0s
+  ERROR matplotlib__matplotlib-31730 search_read: RuntimeError: git checkout --quiet --force bccbad93b2057b2709e2a7d2e42fe595c78d0687 failed: fatal: Unable to create '/home/happy/Desktop/soen6141-fl/repos/matplotlib__matplotlib/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a 
+[6/51] matplotlib__matplotlib-31730               nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.0s
+  ERROR matplotlib__matplotlib-32105 search_read: RuntimeError: git checkout --quiet --force c7f1d3aa07fc5fa979db23e1a6f103eea6612892 failed: fatal: Unable to create '/home/happy/Desktop/soen6141-fl/repos/matplotlib__matplotlib/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a 
+[7/51] matplotlib__matplotlib-32105               nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.0s
+  ERROR matplotlib__matplotlib-32510 search_read: RuntimeError: git checkout --quiet --force f53bde8826338f28fd83f947052daeebebd9b127 failed: fatal: Unable to create '/home/happy/Desktop/soen6141-fl/repos/matplotlib__matplotlib/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a 
+[8/51] matplotlib__matplotlib-32510               nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.0s
+[9/51] pallets__flask-5786                        nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[10/51] pandas-dev__pandas-71158                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   1.7s
+[11/51] pandas-dev__pandas-62601                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   1.6s
+[12/51] pandas-dev__pandas-71189                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  31.1s
+[13/51] pandas-dev__pandas-63901                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   1.6s
+[14/51] pandas-dev__pandas-71288                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  40.4s
+[15/51] psf__black-5397                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.4s
+[16/51] psf__black-5225                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.6s
+[17/51] psf__black-4672                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.4s
+[18/51] psf__black-4632                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.4s
+[19/51] psf__black-4963                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.4s
+[20/51] psf__black-5488                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.5s
+[21/51] psf__black-4740                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.4s
+    network error (ReadTimeout), retrying
+    network error (ReadTimeout), retrying
+[22/51] psf__black-4609                            nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1 610.3s
+[23/51] pydantic__pydantic-13991                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.7s
+[24/51] pydantic__pydantic-12521                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.6s
+[25/51] pydantic__pydantic-12812                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.5s
+[26/51] pydantic__pydantic-13318                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.5s
+[27/51] pydantic__pydantic-13713                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  23.1s
+[28/51] pydantic__pydantic-11454                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  28.9s
+[29/51] pytest-dev__pytest-14161                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.3s
+[30/51] pytest-dev__pytest-14456                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   9.9s
+[31/51] pytest-dev__pytest-15172                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.4s
+[32/51] pytest-dev__pytest-14637                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.3s
+[33/51] pytest-dev__pytest-13910                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.3s
+[34/51] pytest-dev__pytest-14953                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  28.8s
+[35/51] pytest-dev__pytest-13885                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.3s
+[36/51] pytest-dev__pytest-14808                   nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.3s
+[37/51] python-poetry__poetry-10658                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  26.5s
+[38/51] python-poetry__poetry-10425                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[39/51] python-poetry__poetry-10314                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[40/51] python-poetry__poetry-10481                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[41/51] python-poetry__poetry-10590                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   0.2s
+[42/51] python-poetry__poetry-10814                nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  31.6s
+[43/51] scikit-learn__scikit-learn-35139           nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  13.4s
+[44/51] scikit-learn__scikit-learn-31030           nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   1.5s
+[45/51] scikit-learn__scikit-learn-34816           nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   8.4s
+[46/51] scikit-learn__scikit-learn-34312           nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  32.9s
+[47/51] sympy__sympy-30588                         nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   2.7s
+[48/51] sympy__sympy-30652                         nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   2.9s
+[49/51] sympy__sympy-30770                         nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1  22.9s
+[50/51] sympy__sympy-30349                         nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   2.7s
+[51/51] sympy__sympy-30071                         nvidia:nvidia/nemotron-3.5-lightning-30b-a3b search_read   run1   2.7s

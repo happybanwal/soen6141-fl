@@ -1,0 +1,34 @@
+  Textualize__rich-3057                         83 source files
+  Textualize__rich-2215                         81 source files
+  Textualize__rich-2333                         82 source files
+  Textualize__rich-3115                         83 source files
+  Textualize__rich-2269                         82 source files
+  Textualize__rich-2821                         83 source files
+  Textualize__rich-2400                         81 source files
+  Textualize__rich-2171                         81 source files
+  cloning psf/black (blobless, first time only)...
+  psf__black-4116                               47 source files
+  psf__black-3496                               46 source files
+  psf__black-3638                               46 source files
+  psf__black-4027                               46 source files
+  psf__black-3018                               46 source files
+  psf__black-4018                               46 source files
+  psf__black-3826                               46 source files
+  psf__black-3676                               46 source files
+  pydantic__pydantic-7895                       96 source files
+  pydantic__pydantic-7784                       96 source files
+  pydantic__pydantic-7091                       96 source files
+  pydantic__pydantic-7781                       96 source files
+  pydantic__pydantic-8245                       98 source files
+  pydantic__pydantic-7770                       96 source files
+  pydantic__pydantic-8153                       98 source files
+  pydantic__pydantic-8175                       97 source files
+  pytest-dev__pytest-11710                      78 source files
+  pytest-dev__pytest-11237                      77 source files
+  pytest-dev__pytest-11417                      77 source files
+  pytest-dev__pytest-11306                      77 source files
+  pytest-dev__pytest-11239                      77 source files
+  pytest-dev__pytest-11282                      77 source files
+  pytest-dev__pytest-11394                      77 source files
+  pytest-dev__pytest-11572                      78 source files
+Prepared: projects cloned and file lists cached. Now start the runs.

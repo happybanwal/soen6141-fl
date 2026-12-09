@@ -1,0 +1,121 @@
+Textualize__rich-3609	Documentation-only change to the Panel parameter description.
+Textualize__rich-3706	Documentation-only correction in progress.track() documentation.
+Textualize__rich-3729	Type annotation correction only; no functional behavior change.
+Textualize__rich-3888	Typing improvement only; no functional behavior change.
+Textualize__rich-3644	Type annotation correction only for Live.__enter__; no functional behavior change.
+Textualize__rich-3784	Type annotation correction only (console.save_html typing); no functional behavior change.
+pytest-dev__pytest-13893	Planned removal/maintenance of deprecated features, not a functional bug.
+pytest-dev__pytest-13431	Public API exposure/design change (ParameterSet), not a defect in existing behavior.
+pydantic__pydantic-12576	Exception hierarchy/API design change, not a functional defect.
+pydantic__pydantic-13077	Performance-only optimization (avoids unnecessary deep copies); performance-only changes are out of scope.
+pydantic__pydantic-12845	Type signature correction only; validate_as already works at runtime.
+Textualize__rich-2240	feature request / new capability, not a defect
+Textualize__rich-2329	feature request / new capability, not a defect
+Textualize__rich-3142	API/design change or deprecation, not a defect
+psf__black-3944	style/design preference change, not a defect
+psf__black-4063	style/design preference change, not a defect
+pydantic__pydantic-7864	feature request / new capability, not a defect
+pytest-dev__pytest-11447	feature request / new capability, not a defect
+pytest-dev__pytest-11456	feature request / new capability, not a defect
+pytest-dev__pytest-10441	question/discussion, not a defect report
+pytest-dev__pytest-11577	documentation-only change, not a functional defect
+pytest-dev__pytest-11354	documentation-only change, not a functional defect
+pytest-dev__pytest-11325	type-annotation/type-checker-only fix, no functional behavior change
+pallets__flask-5916	API/design change or deprecation, not a defect
+pallets__flask-5895	API/design change or deprecation, not a defect
+pallets__flask-5815	refactor/maintenance, not a defect
+pallets__flask-5816	API/design change or deprecation, not a defect
+pallets__flask-5691	type-annotation/type-checker-only fix, no functional behavior change
+pandas-dev__pandas-66263	performance-only change, out of scope
+pandas-dev__pandas-71055	documentation-only change, not a functional defect
+scikit-learn__scikit-learn-34401	documentation-only change, not a functional defect
+scikit-learn__scikit-learn-34354	documentation-only change, not a functional defect
+scikit-learn__scikit-learn-34170	documentation-only change, not a functional defect
+scikit-learn__scikit-learn-34511	refactor/maintenance, not a defect
+matplotlib__matplotlib-30622	refactor/maintenance, not a defect
+sympy__sympy-30387	feature request / new capability, not a defect
+python-poetry__poetry-10582	API/design change or deprecation, not a defect
+pydantic__pydantic-13867	performance-only change, out of scope
+pydantic__pydantic-13148	question/discussion, not a defect report
+pydantic__pydantic-12300	feature request / new capability, not a defect
+pydantic__pydantic-12031	feature request / new capability, not a defect
+pydantic__pydantic-12605	feature request / new capability, not a defect
+pytest-dev__pytest-15254	performance-only change, out of scope
+pytest-dev__pytest-13564	feature request / new capability, not a defect
+pytest-dev__pytest-14942	performance-only change, out of scope
+pytest-dev__pytest-13354	API/design change or deprecation, not a defect
+pytest-dev__pytest-14675	feature request / new capability, not a defect
+pytest-dev__pytest-14606	type-annotation/type-checker-only fix, no functional behavior change
+pytest-dev__pytest-14513	question/discussion, not a defect report
+pytest-dev__pytest-14396	type-annotation/type-checker-only fix, no functional behavior change
+pytest-dev__pytest-14461	feature request / new capability, not a defect
+pytest-dev__pytest-14434	API/design change or deprecation, not a defect
+pytest-dev__pytest-14389	feature request / new capability, not a defect
+pytest-dev__pytest-14234	type-annotation/type-checker-only fix, no functional behavior change
+pytest-dev__pytest-14371	feature request / new capability, not a defect
+pytest-dev__pytest-14023	feature request / new capability, not a defect
+pytest-dev__pytest-13917	refactor/maintenance, not a defect
+pytest-dev__pytest-13816	error-message wording quality, not incorrect behavior
+psf__black-5209	documentation-only change, not a functional defect
+psf__black-4725	style/design preference change, not a defect
+psf__black-4678	style/design preference change, not a defect
+psf__black-4944	feature request / new capability, not a defect
+psf__black-4802	feature request / new capability, not a defect
+pandas-dev__pandas-69153	question/discussion, not a defect report
+pandas-dev__pandas-68459	error-message wording quality, not incorrect behavior
+pandas-dev__pandas-71418	CI/test-infrastructure or packaging issue, not a defect in package behavior
+pandas-dev__pandas-64979	feature request / new capability, not a defect
+pandas-dev__pandas-66378	documentation-only change, not a functional defect
+pandas-dev__pandas-71043	documentation-only change, not a functional defect
+scikit-learn__scikit-learn-33401	feature request / new capability, not a defect
+scikit-learn__scikit-learn-34992	documentation-only change, not a functional defect
+scikit-learn__scikit-learn-34926	CI/test-infrastructure or packaging issue, not a defect in package behavior
+scikit-learn__scikit-learn-34900	documentation-only change, not a functional defect
+scikit-learn__scikit-learn-34621	CI/test-infrastructure or packaging issue, not a defect in package behavior
+scikit-learn__scikit-learn-34608	CI/test-infrastructure or packaging issue, not a defect in package behavior
+scikit-learn__scikit-learn-34578	CI/test-infrastructure or packaging issue, not a defect in package behavior
+scikit-learn__scikit-learn-34537	question/discussion, not a defect report
+scikit-learn__scikit-learn-34521	CI/test-infrastructure or packaging issue, not a defect in package behavior
+scikit-learn__scikit-learn-34505	documentation-only change, not a functional defect
+scikit-learn__scikit-learn-34385	performance-only change, out of scope
+scikit-learn__scikit-learn-34311	CI/test-infrastructure or packaging issue, not a defect in package behavior
+scikit-learn__scikit-learn-34315	documentation-only change, not a functional defect
+sympy__sympy-30790	feature request / new capability, not a defect
+sympy__sympy-30568	feature request / new capability, not a defect
+sympy__sympy-30524	documentation-only change, not a functional defect
+sympy__sympy-30257	CI/test-infrastructure or packaging issue, not a defect in package behavior
+sympy__sympy-30269	feature request / new capability, not a defect
+sympy__sympy-30268	feature request / new capability, not a defect
+sympy__sympy-30271	feature request / new capability, not a defect
+sympy__sympy-29910	feature request / new capability, not a defect
+sympy__sympy-29849	documentation-only change, not a functional defect
+python-poetry__poetry-10559	feature request / new capability, not a defect
+python-poetry__poetry-10451	feature request / new capability, not a defect
+pallets__flask-5776	type-annotation/type-checker-only fix, no functional behavior change
+matplotlib__matplotlib-32240	performance-only change, out of scope
+Textualize__rich-2486	feature request / new capability, not a defect
+Textualize__rich-2485	feature request / new capability, not a defect
+Textualize__rich-2207	feature request / new capability, not a defect
+psf__black-4078	style/design preference change, not a defect
+psf__black-3923	documentation-only change, not a functional defect
+psf__black-4043	style/design preference change, not a defect
+psf__black-4011	style/design preference change, not a defect
+psf__black-4007	style/design preference change, not a defect
+psf__black-3861	style/design preference change, not a defect
+psf__black-3742	feature request / new capability, not a defect
+pydantic__pydantic-8348	style/design preference change, not a defect
+pydantic__pydantic-8272	type-annotation/type-checker-only fix, no functional behavior change
+pydantic__pydantic-8160	documentation-only change, not a functional defect
+pydantic__pydantic-7007	feature request / new capability, not a defect
+pydantic__pydantic-8076	documentation-only change, not a functional defect
+pydantic__pydantic-8051	documentation-only change, not a functional defect
+pydantic__pydantic-7845	feature request / new capability, not a defect
+pydantic__pydantic-7858	feature request / new capability, not a defect
+pydantic__pydantic-7838	feature request / new capability, not a defect
+pydantic__pydantic-7714	feature request / new capability, not a defect
+pytest-dev__pytest-11695	documentation-only change, not a functional defect
+pytest-dev__pytest-11676	refactor/maintenance, not a defect
+pytest-dev__pytest-11610	feature request / new capability, not a defect
+pytest-dev__pytest-11091	documentation-only change, not a functional defect
+pytest-dev__pytest-10617	feature request / new capability, not a defect
+matplotlib__matplotlib-32004	fix is in a documentation gallery example, not package source

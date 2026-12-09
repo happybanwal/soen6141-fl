@@ -1,0 +1,1 @@
+{"model": "openai/gpt-oss-20b", "run": 1, "prompt_sha256": "2decb34dc69f0a3c0465cd49fb3fc6c8f8122aefa00303d6af850c65efda6b16", "response": "{\"name\": \"repo_browser.search\", \"arguments\": {\"path\": \"\", \"query\": \"PydanticUserError\", \"max_results\": 20}\n}", "usage": {}, "error": "tool_use_failed"}

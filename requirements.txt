@@ -1,0 +1,4 @@
+# Python 3.10+
+requests>=2.28
+# optional: only for figures (analyze.py --no-figures skips them)
+matplotlib>=3.6

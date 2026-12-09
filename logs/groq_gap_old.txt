@@ -1,0 +1,36 @@
+[1/32] Textualize__rich-3057                      groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[2/32] Textualize__rich-2215                      groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[3/32] Textualize__rich-2333                      groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[4/32] Textualize__rich-3115                      groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[5/32] Textualize__rich-2269                      groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[6/32] Textualize__rich-2821                      groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[7/32] Textualize__rich-2400                      groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[8/32] Textualize__rich-2171                      groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[9/32] psf__black-4116                            groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[10/32] psf__black-3496                            groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[11/32] psf__black-3638                            groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[12/32] psf__black-4027                            groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[13/32] psf__black-3018                            groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[14/32] psf__black-4018                            groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[15/32] psf__black-3826                            groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[16/32] psf__black-3676                            groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[17/32] pydantic__pydantic-7895                    groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[18/32] pydantic__pydantic-7784                    groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[19/32] pydantic__pydantic-7091                    groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[20/32] pydantic__pydantic-7781                    groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[21/32] pydantic__pydantic-8245                    groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[22/32] pydantic__pydantic-7770                    groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[23/32] pydantic__pydantic-8153                    groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[24/32] pydantic__pydantic-8175                    groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[25/32] pytest-dev__pytest-11710                   groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[26/32] pytest-dev__pytest-11237                   groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[27/32] pytest-dev__pytest-11417                   groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[28/32] pytest-dev__pytest-11306                   groq:openai/gpt-oss-20b          baseline      run1   3.7s
+[29/32] pytest-dev__pytest-11239                   groq:openai/gpt-oss-20b          baseline      run1   1.8s
+[30/32] pytest-dev__pytest-11282                   groq:openai/gpt-oss-20b          baseline      run1   3.5s
+    groq 429, waiting 16s
+    groq 429, waiting 15s
+[31/32] pytest-dev__pytest-11394                   groq:openai/gpt-oss-20b          baseline      run1  38.2s
+    groq 429, waiting 18s
+    groq 429, waiting 13s
+[32/32] pytest-dev__pytest-11572                   groq:openai/gpt-oss-20b          baseline      run1  33.7s

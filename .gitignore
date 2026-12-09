@@ -1,0 +1,23 @@
+# --- secrets: never commit ---
+.env
+*.env
+*.key
+*secret*
+*token*
+keys*.sh
+
+# --- large or re-creatable ---
+# cloned projects (fl_run.py --prepare re-creates them)
+repos/
+nohup.out
+*.zip
+# early phase-1 copy, superseded by data/ and results/
+lapdata/
+
+# --- Python / editor ---
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,62 @@
+{
+  "since": "2025-01-01",
+  "until": "2026-10-31",
+  "max_files": 3,
+  "per_repo": {
+    "pandas-dev/pandas": {
+      "prs_screened": 300,
+      "drop:issue_before_cutoff": 143,
+      "drop:no_linked_issue": 119,
+      "accepted": 26,
+      "drop:multiple_linked_issues": 4,
+      "drop:no_src_py_changes": 7,
+      "drop:too_many_src_files": 1
+    },
+    "scikit-learn/scikit-learn": {
+      "prs_screened": 300,
+      "drop:no_linked_issue": 186,
+      "drop:no_src_py_changes": 14,
+      "drop:multiple_linked_issues": 21,
+      "accepted": 27,
+      "drop:linked_item_is_pr": 50,
+      "drop:issue_before_cutoff": 2
+    },
+    "sympy/sympy": {
+      "prs_screened": 300,
+      "drop:no_linked_issue": 39,
+      "drop:linked_item_is_pr": 131,
+      "accepted": 37,
+      "drop:multiple_linked_issues": 66,
+      "drop:issue_before_cutoff": 15,
+      "drop:no_src_py_changes": 8,
+      "drop:too_many_src_files": 4
+    },
+    "python-poetry/poetry": {
+      "prs_screened": 300,
+      "drop:no_linked_issue": 216,
+      "accepted": 35,
+      "drop:issue_not_found": 1,
+      "drop:issue_before_cutoff": 21,
+      "drop:no_src_py_changes": 18,
+      "drop:linked_item_is_pr": 3,
+      "drop:multiple_linked_issues": 3,
+      "drop:too_many_src_files": 3
+    },
+    "pallets/flask": {
+      "prs_screened": 45,
+      "drop:no_linked_issue": 25,
+      "drop:issue_before_cutoff": 3,
+      "accepted": 10,
+      "drop:no_src_py_changes": 7
+    },
+    "matplotlib/matplotlib": {
+      "prs_screened": 300,
+      "drop:no_linked_issue": 173,
+      "drop:multiple_linked_issues": 15,
+      "drop:issue_before_cutoff": 2,
+      "drop:no_src_py_changes": 10,
+      "accepted": 16,
+      "drop:issue_not_found": 84
+    }
+  }
+}

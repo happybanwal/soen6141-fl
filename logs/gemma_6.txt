@@ -1,0 +1,295 @@
+nohup: ignoring input
+[1/105] Textualize__rich-3871                      google:gemma-4-31b-it            baseline      run1   0.0s
+    google 503, waiting 2s
+    google 429, waiting 4s
+    google 429, waiting 8s
+    google 429, waiting 16s
+    google 503, waiting 32s
+    google 429, waiting 64s
+    google 503, waiting 64s
+[2/105] Textualize__rich-3871                      google:gemma-4-31b-it            search        run1 387.4s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+[3/105] Textualize__rich-3871                      google:gemma-4-31b-it            search_paths  run1 331.4s
+[4/105] Textualize__rich-3871                      google:gemma-4-31b-it            read          run1   0.0s
+[5/105] Textualize__rich-3871                      google:gemma-4-31b-it            check         run1   0.0s
+[6/105] Textualize__rich-3871                      google:gemma-4-31b-it            check_nocode  run1   0.0s
+[7/105] Textualize__rich-3871                      google:gemma-4-31b-it            examples      run1   0.0s
+[8/105] matplotlib__matplotlib-32454               google:gemma-4-31b-it            baseline      run1   0.0s
+[9/105] matplotlib__matplotlib-32454               google:gemma-4-31b-it            search        run1   0.9s
+[10/105] matplotlib__matplotlib-32454               google:gemma-4-31b-it            search_paths  run1   0.8s
+[11/105] matplotlib__matplotlib-32454               google:gemma-4-31b-it            read          run1   0.0s
+[12/105] matplotlib__matplotlib-32454               google:gemma-4-31b-it            check         run1   0.0s
+[13/105] matplotlib__matplotlib-32454               google:gemma-4-31b-it            check_nocode  run1   0.0s
+[14/105] matplotlib__matplotlib-32454               google:gemma-4-31b-it            examples      run1   0.0s
+[15/105] matplotlib__matplotlib-31730               google:gemma-4-31b-it            baseline      run1   0.0s
+[16/105] matplotlib__matplotlib-31730               google:gemma-4-31b-it            search        run1   0.9s
+[17/105] matplotlib__matplotlib-31730               google:gemma-4-31b-it            search_paths  run1   0.8s
+[18/105] matplotlib__matplotlib-31730               google:gemma-4-31b-it            read          run1   0.0s
+[19/105] matplotlib__matplotlib-31730               google:gemma-4-31b-it            check         run1   0.0s
+[20/105] matplotlib__matplotlib-31730               google:gemma-4-31b-it            check_nocode  run1   0.0s
+[21/105] matplotlib__matplotlib-31730               google:gemma-4-31b-it            examples      run1   0.0s
+[22/105] pandas-dev__pandas-71276                   google:gemma-4-31b-it            baseline      run1   0.0s
+    google 503, waiting 2s
+    google 503, waiting 4s
+[23/105] pandas-dev__pandas-71276                   google:gemma-4-31b-it            search        run1 228.2s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+[24/105] pandas-dev__pandas-71276                   google:gemma-4-31b-it            search_paths  run1 478.1s
+[25/105] pandas-dev__pandas-71276                   google:gemma-4-31b-it            read          run1   0.0s
+[26/105] pandas-dev__pandas-71276                   google:gemma-4-31b-it            check         run1   0.0s
+[27/105] pandas-dev__pandas-71276                   google:gemma-4-31b-it            check_nocode  run1   0.0s
+[28/105] pandas-dev__pandas-71276                   google:gemma-4-31b-it            examples      run1   0.0s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+    google 503, waiting 64s
+[29/105] pandas-dev__pandas-62051                   google:gemma-4-31b-it            baseline      run1 349.9s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+    google 503, waiting 64s
+[30/105] pandas-dev__pandas-62051                   google:gemma-4-31b-it            search        run1 466.7s
+    google 429, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+[31/105] pandas-dev__pandas-62051                   google:gemma-4-31b-it            search_paths  run1 320.0s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 429, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+[32/105] pandas-dev__pandas-62051                   google:gemma-4-31b-it            read          run1 625.4s
+[33/105] pandas-dev__pandas-62051                   google:gemma-4-31b-it            check         run1 138.2s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+[34/105] pandas-dev__pandas-62051                   google:gemma-4-31b-it            check_nocode  run1 113.8s
+[35/105] pandas-dev__pandas-62051                   google:gemma-4-31b-it            examples      run1   0.0s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+[36/105] psf__black-4733                            google:gemma-4-31b-it            baseline      run1 149.4s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+[37/105] psf__black-4733                            google:gemma-4-31b-it            search        run1 397.1s
+    google 503, waiting 2s
+[38/105] psf__black-4733                            google:gemma-4-31b-it            search_paths  run1 171.5s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 429, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+    google 503, waiting 64s
+[39/105] psf__black-4733                            google:gemma-4-31b-it            read          run1 416.7s
+    google 503, waiting 2s
+[40/105] psf__black-4733                            google:gemma-4-31b-it            check         run1 193.4s
+    google 503, waiting 2s
+[41/105] psf__black-4733                            google:gemma-4-31b-it            check_nocode  run1 168.2s
+[42/105] psf__black-4733                            google:gemma-4-31b-it            examples      run1 132.9s
+    google 503, waiting 2s
+    google 503, waiting 4s
+[43/105] psf__black-5474                            google:gemma-4-31b-it            baseline      run1  88.1s
+    google 503, waiting 2s
+[44/105] psf__black-5474                            google:gemma-4-31b-it            search        run1  92.7s
+[45/105] psf__black-5474                            google:gemma-4-31b-it            search_paths  run1  29.3s
+    google 503, waiting 2s
+    google 429, waiting 4s
+    google 429, waiting 8s
+    google 429, waiting 16s
+    google 503, waiting 32s
+[46/105] psf__black-5474                            google:gemma-4-31b-it            read          run1 201.8s
+    google 503, waiting 2s
+    google 503, waiting 4s
+[47/105] psf__black-5474                            google:gemma-4-31b-it            check         run1 129.9s
+    google 503, waiting 2s
+    google 503, waiting 4s
+[48/105] psf__black-5474                            google:gemma-4-31b-it            check_nocode  run1  62.1s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 429, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+[49/105] psf__black-5474                            google:gemma-4-31b-it            examples      run1 506.5s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+[50/105] pydantic__pydantic-12543                   google:gemma-4-31b-it            baseline      run1 210.3s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 429, waiting 16s
+    google 503, waiting 32s
+[51/105] pydantic__pydantic-12543                   google:gemma-4-31b-it            search        run1 237.1s
+[52/105] pydantic__pydantic-12543                   google:gemma-4-31b-it            search_paths  run1 106.0s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+[53/105] pydantic__pydantic-12543                   google:gemma-4-31b-it            read          run1 187.2s
+[54/105] pydantic__pydantic-12543                   google:gemma-4-31b-it            check         run1 137.6s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+[55/105] pydantic__pydantic-12543                   google:gemma-4-31b-it            check_nocode  run1 153.7s
+[56/105] pydantic__pydantic-12543                   google:gemma-4-31b-it            examples      run1  92.7s
+[57/105] pydantic__pydantic-13716                   google:gemma-4-31b-it            baseline      run1  77.0s
+    google 503, waiting 2s
+[58/105] pydantic__pydantic-13716                   google:gemma-4-31b-it            search        run1  86.3s
+    google 503, waiting 2s
+[59/105] pydantic__pydantic-13716                   google:gemma-4-31b-it            search_paths  run1  84.4s
+    google 503, waiting 2s
+    google 503, waiting 4s
+[60/105] pydantic__pydantic-13716                   google:gemma-4-31b-it            read          run1 165.8s
+[61/105] pydantic__pydantic-13716                   google:gemma-4-31b-it            check         run1  83.7s
+    google 503, waiting 2s
+[62/105] pydantic__pydantic-13716                   google:gemma-4-31b-it            check_nocode  run1  70.5s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+[63/105] pydantic__pydantic-13716                   google:gemma-4-31b-it            examples      run1 106.7s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+[64/105] pytest-dev__pytest-14161                   google:gemma-4-31b-it            baseline      run1 237.7s
+    google 503, waiting 2s
+[65/105] pytest-dev__pytest-14161                   google:gemma-4-31b-it            search        run1  77.9s
+    google 429, waiting 2s
+    google 429, waiting 4s
+    google 429, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 429, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+    google 503, waiting 64s
+[66/105] pytest-dev__pytest-14161                   google:gemma-4-31b-it            search_paths  run1 413.3s
+[67/105] pytest-dev__pytest-14161                   google:gemma-4-31b-it            read          run1   0.0s
+[68/105] pytest-dev__pytest-14161                   google:gemma-4-31b-it            check         run1   0.0s
+[69/105] pytest-dev__pytest-14161                   google:gemma-4-31b-it            check_nocode  run1   0.0s
+    google 429, waiting 2s
+    google 429, waiting 4s
+    google 429, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 503, waiting 64s
+[70/105] pytest-dev__pytest-14161                   google:gemma-4-31b-it            examples      run1 330.4s
+[71/105] pytest-dev__pytest-14700                   google:gemma-4-31b-it            baseline      run1 120.0s
+    google 503, waiting 2s
+    google 429, waiting 4s
+    google 429, waiting 8s
+    google 429, waiting 16s
+    google 429, waiting 32s
+    google 503, waiting 64s
+    google 429, waiting 64s
+    google 503, waiting 64s
+    google 429, waiting 64s
+    google 429, waiting 64s
+[72/105] pytest-dev__pytest-14700                   google:gemma-4-31b-it            search        run1 396.9s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+    google 503, waiting 32s
+    google 429, waiting 64s
+[73/105] pytest-dev__pytest-14700                   google:gemma-4-31b-it            search_paths  run1 292.4s
+    google 429, waiting 2s
+    google 429, waiting 4s
+    google 429, waiting 8s
+    google 503, waiting 16s
+[74/105] pytest-dev__pytest-14700                   google:gemma-4-31b-it            read          run1 138.7s
+    google 503, waiting 2s
+[75/105] pytest-dev__pytest-14700                   google:gemma-4-31b-it            check         run1 143.3s
+    google 503, waiting 2s
+    google 503, waiting 4s
+[76/105] pytest-dev__pytest-14700                   google:gemma-4-31b-it            check_nocode  run1 149.2s
+    google 429, waiting 2s
+    google 429, waiting 4s
+[77/105] pytest-dev__pytest-14700                   google:gemma-4-31b-it            examples      run1 107.9s
+[78/105] python-poetry__poetry-10658                google:gemma-4-31b-it            baseline      run1   0.0s
+[79/105] python-poetry__poetry-10658                google:gemma-4-31b-it            search        run1  93.7s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 429, waiting 16s
+    google 429, waiting 32s
+    google 503, waiting 64s
+[80/105] python-poetry__poetry-10658                google:gemma-4-31b-it            search_paths  run1 247.4s
+[81/105] python-poetry__poetry-10658                google:gemma-4-31b-it            read          run1   0.0s
+[82/105] python-poetry__poetry-10658                google:gemma-4-31b-it            check         run1   0.0s
+[83/105] python-poetry__poetry-10658                google:gemma-4-31b-it            check_nocode  run1   0.0s
+[84/105] python-poetry__poetry-10658                google:gemma-4-31b-it            examples      run1   0.0s
+[85/105] scikit-learn__scikit-learn-34307           google:gemma-4-31b-it            baseline      run1   0.0s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 429, waiting 16s
+[86/105] scikit-learn__scikit-learn-34307           google:gemma-4-31b-it            search        run1  66.1s
+[87/105] scikit-learn__scikit-learn-34307           google:gemma-4-31b-it            search_paths  run1  26.9s
+[88/105] scikit-learn__scikit-learn-34307           google:gemma-4-31b-it            read          run1   0.0s
+[89/105] scikit-learn__scikit-learn-34307           google:gemma-4-31b-it            check         run1   0.0s
+[90/105] scikit-learn__scikit-learn-34307           google:gemma-4-31b-it            check_nocode  run1   0.0s
+[91/105] scikit-learn__scikit-learn-34307           google:gemma-4-31b-it            examples      run1   0.0s
+[92/105] sympy__sympy-29758                         google:gemma-4-31b-it            baseline      run1   0.0s
+    google 429, waiting 2s
+[93/105] sympy__sympy-29758                         google:gemma-4-31b-it            search        run1 128.0s
+    google 503, waiting 2s
+[94/105] sympy__sympy-29758                         google:gemma-4-31b-it            search_paths  run1 124.3s
+[95/105] sympy__sympy-29758                         google:gemma-4-31b-it            read          run1   0.0s
+[96/105] sympy__sympy-29758                         google:gemma-4-31b-it            check         run1   0.0s
+[97/105] sympy__sympy-29758                         google:gemma-4-31b-it            check_nocode  run1   0.0s
+[98/105] sympy__sympy-29758                         google:gemma-4-31b-it            examples      run1   0.0s
+[99/105] sympy__sympy-30665                         google:gemma-4-31b-it            baseline      run1   0.0s
+[100/105] sympy__sympy-30665                         google:gemma-4-31b-it            search        run1 162.5s
+    google 503, waiting 2s
+    google 503, waiting 4s
+    google 503, waiting 8s
+    google 503, waiting 16s
+[101/105] sympy__sympy-30665                         google:gemma-4-31b-it            search_paths  run1 236.4s
+[102/105] sympy__sympy-30665                         google:gemma-4-31b-it            read          run1   0.0s
+[103/105] sympy__sympy-30665                         google:gemma-4-31b-it            check         run1   0.0s
+[104/105] sympy__sympy-30665                         google:gemma-4-31b-it            check_nocode  run1   0.0s
+[105/105] sympy__sympy-30665                         google:gemma-4-31b-it            examples      run1   0.0s

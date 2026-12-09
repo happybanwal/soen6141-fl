@@ -1,0 +1,92 @@
+  Textualize__rich-3841                        105 source files
+  Textualize__rich-3838                        105 source files
+  Textualize__rich-4038                        105 source files
+  Textualize__rich-3740                        105 source files
+  Textualize__rich-3943                        105 source files
+  Textualize__rich-3727                        124 source files
+  Textualize__rich-3881                         83 source files
+  Textualize__rich-3897                         83 source files
+  Textualize__rich-4041                        105 source files
+  Textualize__rich-3796                        105 source files
+  Textualize__rich-3871                        105 source files
+  matplotlib__matplotlib-32454                 260 source files
+  matplotlib__matplotlib-32143                 258 source files
+  matplotlib__matplotlib-31971                 260 source files
+  matplotlib__matplotlib-32222                 258 source files
+  matplotlib__matplotlib-31730                 260 source files   (baseline prompt over the cap: only Search can run)
+  matplotlib__matplotlib-32327                 260 source files
+  matplotlib__matplotlib-31962                 258 source files   (baseline prompt over the cap: only Search can run)
+  matplotlib__matplotlib-32510                 260 source files   (baseline prompt over the cap: only Search can run)
+  pallets__flask-5774                           24 source files
+  pallets__flask-6093                           24 source files
+  pallets__flask-5786                           24 source files
+  pallets__flask-5729                           24 source files
+  pandas-dev__pandas-71158                     299 source files
+  pandas-dev__pandas-62682                     299 source files
+  pandas-dev__pandas-71189                     299 source files
+  pandas-dev__pandas-71159                     299 source files   (baseline prompt over the cap: only Search can run)
+  pandas-dev__pandas-71288                     299 source files   (baseline prompt over the cap: only Search can run)
+  pandas-dev__pandas-71275                     299 source files   (baseline prompt over the cap: only Search can run)
+  pandas-dev__pandas-71276                     299 source files   (baseline prompt over the cap: only Search can run)
+  pandas-dev__pandas-62051                     299 source files
+  psf__black-5460                               49 source files
+  psf__black-5397                               49 source files
+  psf__black-5328                               49 source files
+  psf__black-4625                               49 source files
+  psf__black-4730                               49 source files
+  psf__black-4642                               49 source files
+  psf__black-5541                               49 source files
+  psf__black-5187                               49 source files
+  psf__black-4740                               49 source files
+  psf__black-4629                               49 source files
+  psf__black-4733                               49 source files
+  psf__black-5474                               49 source files
+  pydantic__pydantic-13115                     112 source files
+  pydantic__pydantic-12543                     114 source files
+  pydantic__pydantic-13991                     113 source files
+  pydantic__pydantic-12492                     114 source files
+  pydantic__pydantic-12521                     114 source files
+  pydantic__pydantic-12812                     115 source files
+  pydantic__pydantic-12813                     115 source files
+  pydantic__pydantic-11454                     113 source files
+  pydantic__pydantic-13450                     112 source files
+  pydantic__pydantic-12754                     114 source files
+  pydantic__pydantic-13716                     113 source files
+  pydantic__pydantic-12446                     114 source files
+  pytest-dev__pytest-14161                      79 source files
+  pytest-dev__pytest-13895                      79 source files
+  pytest-dev__pytest-14700                      87 source files
+  pytest-dev__pytest-14456                      80 source files
+  pytest-dev__pytest-13974                      79 source files
+  pytest-dev__pytest-14619                      88 source files
+  pytest-dev__pytest-14638                      87 source files
+  pytest-dev__pytest-14637                      87 source files
+  pytest-dev__pytest-13910                      79 source files
+  pytest-dev__pytest-14492                      80 source files
+  pytest-dev__pytest-13885                      80 source files
+  pytest-dev__pytest-15005                      88 source files
+  python-poetry__poetry-10658                  191 source files   (baseline prompt over the cap: only Search can run)
+  python-poetry__poetry-10702                  191 source files
+  python-poetry__poetry-10602                  191 source files   (baseline prompt over the cap: only Search can run)
+  python-poetry__poetry-10698                  191 source files
+  python-poetry__poetry-10590                  191 source files
+  python-poetry__poetry-10423                  191 source files
+  python-poetry__poetry-10179                  191 source files
+  python-poetry__poetry-10814                  191 source files   (baseline prompt over the cap: only Search can run)
+  scikit-learn__scikit-learn-35139             362 source files   (baseline prompt over the cap: only Search can run)
+  scikit-learn__scikit-learn-31030             347 source files   (baseline prompt over the cap: only Search can run)
+  scikit-learn__scikit-learn-34307             347 source files   (baseline prompt over the cap: only Search can run)
+  scikit-learn__scikit-learn-35038             362 source files   (baseline prompt over the cap: only Search can run)
+  scikit-learn__scikit-learn-34816             347 source files   (baseline prompt over the cap: only Search can run)
+  scikit-learn__scikit-learn-33822             347 source files   (baseline prompt over the cap: only Search can run)
+  scikit-learn__scikit-learn-34483             347 source files   (baseline prompt over the cap: only Search can run)
+  scikit-learn__scikit-learn-34312             362 source files   (baseline prompt over the cap: only Search can run)
+  sympy__sympy-30652                           860 source files   (baseline prompt over the cap: only Search can run)
+  sympy__sympy-29758                           847 source files   (baseline prompt over the cap: only Search can run)
+  sympy__sympy-30349                           857 source files   (baseline prompt over the cap: only Search can run)
+  sympy__sympy-30665                           860 source files   (baseline prompt over the cap: only Search can run)
+  sympy__sympy-30617                           860 source files   (baseline prompt over the cap: only Search can run)
+  sympy__sympy-30071                           854 source files   (baseline prompt over the cap: only Search can run)
+  sympy__sympy-30778                           860 source files   (baseline prompt over the cap: only Search can run)
+  sympy__sympy-30644                           860 source files   (baseline prompt over the cap: only Search can run)
+Prepared: projects cloned and file lists cached. Now start the runs.

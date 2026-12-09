@@ -1,0 +1,174 @@
+== Textualize/rich
+  + PR #3192 -> issue #3142 ['rich/panel.py']
+  + PR #3180 -> issue #3176 ['rich/_wrap.py', 'rich/cells.py']
+  + PR #3130 -> issue #3115 ['rich/markdown.py']
+  + PR #3067 -> issue #3057 ['rich/highlighter.py']
+  + PR #3065 -> issue #3013 ['rich/pretty.py']
+  + PR #3064 -> issue #3053 ['rich/markdown.py']
+  + PR #3063 -> issue #2987 ['rich/markup.py']
+  + PR #3006 -> issue #2875 ['rich/repr.py']
+  + PR #2923 -> issue #2859 ['rich/console.py']
+  + PR #2852 -> issue #2726 ['rich/live.py']
+  + PR #2850 -> issue #2821 ['rich/syntax.py', 'rich/text.py', 'rich/traceback.py']
+  + PR #2844 -> issue #2832 ['rich/_export_format.py']
+  + PR #2820 -> issue #2819 ['rich/pretty.py']
+  + PR #2806 -> issue #2803 ['rich/pretty.py']
+  + PR #2804 -> issue #2740 ['rich/console.py']
+  + PR #2799 -> issue #2688 ['rich/ansi.py']
+  + PR #2754 -> issue #2271 ['rich/traceback.py']
+  + PR #2683 -> issue #2668 ['rich/file_proxy.py']
+  + PR #2678 -> issue #2645 ['rich/console.py']
+  + PR #2657 -> issue #2649 ['rich/pretty.py', 'rich/traceback.py']
+  + PR #2642 -> issue #2641 ['rich/_export_format.py']
+  + PR #2543 -> issue #2466 ['rich/panel.py', 'rich/text.py']
+  + PR #2533 -> issue #2269 ['rich/markdown.py']
+  + PR #2513 -> issue #2400 ['rich/color.py', 'rich/console.py', 'rich/logging.py']
+  + PR #2491 -> issue #2486 ['rich/pretty.py']
+  + PR #2489 -> issue #2485 ['rich/pretty.py']
+  + PR #2424 -> issue #2422 ['rich/console.py']
+  + PR #2387 -> issue #2386 ['rich/syntax.py']
+  + PR #2341 -> issue #2329 ['rich/syntax.py']
+  + PR #2339 -> issue #2333 ['rich/_win32_console.py']
+  + PR #2330 -> issue #2312 ['rich/box.py', 'rich/table.py']
+  + PR #2305 -> issue #2291 ['rich/live.py']
+  + PR #2296 -> issue #2273 ['rich/_wrap.py', 'rich/cells.py']
+  + PR #2294 -> issue #2284 ['rich/_inspect.py', 'rich/control.py', 'rich/text.py']
+  + PR #2247 -> issue #2240 ['rich/syntax.py']
+  + PR #2226 -> issue #2207 ['rich/traceback.py']
+  + PR #2225 -> issue #2206 ['rich/traceback.py']
+  + PR #2219 -> issue #2214 ['rich/default_styles.py', 'rich/highlighter.py']
+  + PR #2216 -> issue #2215 ['rich/pretty.py']
+  + PR #2212 -> issue #2197 ['rich/__init__.py']
+  + PR #2209 -> issue #2047 ['rich/file_proxy.py']
+  + PR #2201 -> issue #2171 ['rich/_export_format.py']
+== psf/black
+  + PR #4128 -> issue #4116 ['src/black/cache.py']
+  + PR #4109 -> issue #4078 ['src/black/lines.py']
+  + PR #4086 -> issue #4062 ['src/black/linegen.py']
+  + PR #4072 -> issue #3923 ['src/black/__init__.py']
+  + PR #4066 -> issue #4063 ['src/black/linegen.py', 'src/black/nodes.py']
+  + PR #4060 -> issue #4043 ['src/black/lines.py', 'src/black/mode.py']
+  + PR #4028 -> issue #4027 ['src/black/lines.py']
+  + PR #4024 -> issue #3850 ['src/black/linegen.py', 'src/black/mode.py']
+  + PR #4019 -> issue #4018 ['src/black/nodes.py']
+  + PR #4015 -> issue #3826 ['src/black/__init__.py']
+  + PR #4012 -> issue #4011 ['src/black/cache.py', 'src/black/handle_ipynb_magics.py', 'src/black/linegen.py']
+  + PR #4010 -> issue #4007 ['src/black/linegen.py', 'src/black/lines.py']
+  + PR #4003 -> issue #4002 ['src/black/nodes.py']
+  + PR #3994 -> issue #3676 ['src/black/linegen.py']
+  + PR #3950 -> issue #3790 ['src/blib2to3/pgen2/parse.py']
+  + PR #3947 -> issue #3944 ['src/black/lines.py', 'src/black/mode.py']
+  + PR #3916 -> issue #3018 ['src/black/linegen.py', 'src/black/mode.py']
+  + PR #3909 -> issue #3756 ['src/black/trans.py']
+  + PR #3862 -> issue #3861 ['src/black/lines.py', 'src/black/mode.py']
+  + PR #3823 -> issue #3820 ['src/black/lines.py', 'src/black/mode.py', 'src/black/nodes.py']
+  + PR #3773 -> issue #3496 ['src/black/parsing.py']
+  + PR #3743 -> issue #3742 ['src/black/__init__.py', 'src/black/concurrency.py']
+  + PR #3740 -> issue #3737 ['src/black/linegen.py', 'src/black/lines.py', 'src/black/nodes.py']
+  + PR #3735 -> issue #3638 ['src/black/linegen.py']
+== pydantic/pydantic
+  + PR #8352 -> issue #8348 ['pydantic/_internal/_generate_schema.py']
+  + PR #8285 -> issue #8272 ['pydantic/functional_validators.py']
+  + PR #8262 -> issue #8153 ['pydantic/_internal/_model_construction.py']
+  + PR #8249 -> issue #8245 ['pydantic/_internal/_validate_call.py']
+  + PR #8190 -> issue #8175 ['pydantic/types.py']
+  + PR #8171 -> issue #8160 ['pydantic/fields.py', 'pydantic/json_schema.py']
+  + PR #8159 -> issue #7007 ['pydantic/_internal/_config.py', 'pydantic/config.py']
+  + PR #8077 -> issue #8076 ['pydantic/types.py']
+  + PR #8059 -> issue #8051 ['pydantic/type_adapter.py']
+  + PR #8027 -> issue #8020 ['pydantic/__init__.py', 'pydantic/_migration.py']
+  + PR #8013 -> issue #7864 ['pydantic/_internal/_generate_schema.py', 'pydantic/fields.py']
+  + PR #8012 -> issue #7971 ['pydantic/types.py']
+  + PR #8004 -> issue #7955 ['pydantic/_internal/_model_construction.py']
+  + PR #7932 -> issue #7931 ['pydantic/_internal/_generics.py']
+  + PR #7927 -> issue #7896 ['pydantic/_internal/_std_types_schema.py']
+  + PR #7898 -> issue #7895 ['pydantic/_internal/_fields.py']
+  + PR #7892 -> issue #7875 ['pydantic/_internal/_forward_ref.py']
+  + PR #7891 -> issue #7845 ['pydantic/_internal/_model_construction.py', 'pydantic/warnings.py']
+  + PR #7889 -> issue #7858 ['pydantic/_internal/_generate_schema.py']
+  + PR #7883 -> issue #7466 ['pydantic/_internal/_validate_call.py']
+  + PR #7865 -> issue #7838 ['pydantic/_internal/_known_annotated_metadata.py', 'pydantic/types.py']
+  + PR #7827 -> issue #7770 ['pydantic/dataclasses.py']
+  + PR #7810 -> issue #7809 ['pydantic/json_schema.py']
+  + PR #7802 -> issue #7781 ['pydantic/_internal/_generate_schema.py']
+  + PR #7800 -> issue #7784 ['pydantic/main.py']
+  + PR #7786 -> issue #7785 ['pydantic/_internal/_model_construction.py']
+  + PR #7775 -> issue #7091 ['pydantic/_internal/_model_construction.py']
+  + PR #7768 -> issue #7714 ['pydantic/_internal/_config.py', 'pydantic/config.py']
+  + PR #7761 -> issue #7759 ['pydantic/_internal/_known_annotated_metadata.py']
+  + PR #7736 -> issue #7727 ['pydantic/_internal/_dataclasses.py', 'pydantic/_internal/_mock_val_ser.py']
+  + PR #7729 -> issue #7720 ['pydantic/types.py']
+  + PR #7683 -> issue #7631 ['pydantic/main.py']
+  + PR #7677 -> issue #7463 ['pydantic/mypy.py']
+  + PR #7654 -> issue #7630 ['pydantic/_internal/_repr.py', 'pydantic/json_schema.py']
+  + PR #7653 -> issue #7645 ['pydantic/_internal/_generate_schema.py']
+  + PR #7646 -> issue #7611 ['pydantic/_internal/_discriminated_union.py']
+== pytest-dev/pytest
+  + PR #11711 -> issue #11710 ['src/_pytest/nodes.py']
+  + PR #11698 -> issue #11695 ['src/_pytest/outcomes.py']
+  + PR #11677 -> issue #11676 ['src/_pytest/fixtures.py', 'src/_pytest/nodes.py', 'src/_pytest/python.py']
+  + PR #11625 -> issue #11610 ['src/_pytest/logging.py']
+  + PR #11594 -> issue #11282 ['src/_pytest/config/__init__.py', 'src/_pytest/config/argparsing.py']
+  + PR #11584 -> issue #11572 ['src/_pytest/faulthandler.py']
+  + PR #11578 -> issue #11577 ['src/_pytest/python_api.py']
+  + PR #11564 -> issue #11563 ['src/_pytest/python.py']
+  + PR #11490 -> issue #11091 ['src/_pytest/junitxml.py', 'src/_pytest/pytester.py']
+  + PR #11489 -> issue #11456 ['src/_pytest/python.py']
+  + PR #11469 -> issue #10617 ['src/_pytest/assertion/util.py']
+  + PR #11453 -> issue #11439 ['src/_pytest/faulthandler.py']
+  + PR #11448 -> issue #11447 ['src/_pytest/recwarn.py']
+  + PR #11424 -> issue #10441 ['src/_pytest/_code/code.py']
+  + PR #11420 -> issue #11417 ['src/_pytest/pathlib.py']
+  + PR #11419 -> issue #11239 ['src/_pytest/assertion/rewrite.py']
+  + PR #11404 -> issue #11394 ['src/_pytest/main.py', 'src/_pytest/pathlib.py']
+  + PR #11390 -> issue #11306 ['src/_pytest/pathlib.py']
+  + PR #11382 -> issue #11367 ['src/_pytest/junitxml.py']
+  + PR #11361 -> issue #11354 ['src/_pytest/cacheprovider.py']
+  + PR #11326 -> issue #11325 ['src/pytest/__init__.py']
+  + PR #11317 -> issue #11237 ['src/_pytest/doctest.py']
+{
+  "since": "2022-01-01",
+  "until": "2023-12-31",
+  "max_files": 3,
+  "per_repo": {
+    "Textualize/rich": {
+      "prs_screened": 200,
+      "drop:no_linked_issue": 153,
+      "accepted": 42,
+      "drop:too_many_src_files": 1,
+      "drop:no_src_py_changes": 2,
+      "drop:multiple_linked_issues": 2
+    },
+    "psf/black": {
+      "prs_screened": 200,
+      "accepted": 24,
+      "drop:no_linked_issue": 147,
+      "drop:no_src_py_changes": 20,
+      "drop:too_many_src_files": 2,
+      "drop:issue_before_cutoff": 3,
+      "drop:duplicate_issue": 1,
+      "drop:multiple_linked_issues": 3
+    },
+    "pydantic/pydantic": {
+      "prs_screened": 200,
+      "drop:no_linked_issue": 98,
+      "drop:linked_item_is_pr": 24,
+      "drop:multiple_linked_issues": 21,
+      "accepted": 36,
+      "drop:no_src_py_changes": 16,
+      "drop:too_many_src_files": 3,
+      "drop:empty_issue_body": 1,
+      "drop:issue_before_cutoff": 1
+    },
+    "pytest-dev/pytest": {
+      "prs_screened": 200,
+      "drop:no_linked_issue": 158,
+      "accepted": 22,
+      "drop:no_src_py_changes": 13,
+      "drop:issue_not_found": 2,
+      "drop:issue_before_cutoff": 2,
+      "drop:duplicate_issue": 2,
+      "drop:too_many_src_files": 1
+    }
+  }
+}

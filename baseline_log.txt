@@ -1,0 +1,163 @@
+== openai/gpt-oss-20b  run 1/1
+  Textualize__rich-3727                      cached  valid
+  Textualize__rich-3609                      cached  valid
+  Textualize__rich-3881                      cached  valid
+  Textualize__rich-3729                      cached  valid
+  Textualize__rich-4041                      cached  valid
+  Textualize__rich-3888                      cached  valid
+  Textualize__rich-3706                      cached  valid
+  Textualize__rich-3644                      cached  valid
+  Textualize__rich-3838                      cached  valid
+  Textualize__rich-3841                      cached  INVALID
+  Textualize__rich-3897                      cached  valid
+  Textualize__rich-3943                      cached  valid
+  psf__black-4629                            cached  INVALID
+  psf__black-4625                            cached  valid
+  psf__black-4642                            cached  valid
+  psf__black-4733                            cached  valid
+  psf__black-4740                            cached  valid
+  psf__black-5328                            cached  INVALID
+  psf__black-5474                            cached  valid
+  psf__black-5541                            cached  valid
+  psf__black-5460                            cached  valid
+  psf__black-4730                            cached  INVALID
+  psf__black-5397                            cached  valid
+  psf__black-5187                            cached  valid
+  pydantic__pydantic-12543                   cached  valid
+  pydantic__pydantic-13077                   cached  valid
+  pydantic__pydantic-13450                   cached  valid
+  pydantic__pydantic-12576                    0.37s  INVALID  (tool_use_failed)
+  pydantic__pydantic-11454                    3.43s  valid
+    429, retrying in 10s
+  pydantic__pydantic-12492                    13.5s  valid
+    429, retrying in 8s
+  pydantic__pydantic-12845                   10.62s  valid
+    429, retrying in 29s
+    429, retrying in 2s
+  pydantic__pydantic-12754                   34.65s  valid
+    429, retrying in 15s
+  pydantic__pydantic-13716                   18.99s  valid
+    429, retrying in 22s
+  pydantic__pydantic-12446                   28.03s  INVALID  (truncated)
+    429, retrying in 18s
+  pydantic__pydantic-12521                   20.14s  valid
+    429, retrying in 23s
+  pydantic__pydantic-12813                   25.57s  valid
+    429, retrying in 13s
+  pytest-dev__pytest-14492                   16.15s  valid
+    429, retrying in 24s
+  pytest-dev__pytest-13895                   28.44s  valid
+    429, retrying in 22s
+  pytest-dev__pytest-13885                   28.65s  INVALID  (truncated)
+    429, retrying in 23s
+    429, retrying in 12s
+  pytest-dev__pytest-14619                   40.01s  valid
+  pytest-dev__pytest-13893                     5.1s  INVALID  (truncated)
+    429, retrying in 32s
+    429, retrying in 15s
+  pytest-dev__pytest-14161                   53.94s  valid
+    429, retrying in 37s
+  pytest-dev__pytest-14700                   43.54s  INVALID  (truncated)
+    429, retrying in 35s
+  pytest-dev__pytest-15005                   38.62s  valid
+  pytest-dev__pytest-14456                    0.89s  valid
+    429, retrying in 6s
+  pytest-dev__pytest-13910                   10.11s  valid
+    429, retrying in 11s
+    429, retrying in 15s
+    429, retrying in 12s
+  pytest-dev__pytest-14638                   42.52s  valid
+    429, retrying in 13s
+  pytest-dev__pytest-13431                   19.02s  INVALID  (truncated)
+== qwen/qwen3.8-27b  run 1/1
+  Textualize__rich-3727                       0.72s  valid
+  Textualize__rich-3609                       0.36s  valid
+  Textualize__rich-3881                       0.36s  valid
+  Textualize__rich-3729                       0.41s  valid
+  Textualize__rich-4041                       0.35s  valid
+    429, retrying in 6s
+  Textualize__rich-3888                       7.58s  valid
+    429, retrying in 7s
+  Textualize__rich-3706                       8.65s  valid
+    429, retrying in 6s
+  Textualize__rich-3644                       7.57s  valid
+    429, retrying in 16s
+  Textualize__rich-3838                      17.62s  valid
+    429, retrying in 11s
+  Textualize__rich-3841                       12.8s  valid
+    429, retrying in 18s
+  Textualize__rich-3897                      19.66s  valid
+    429, retrying in 16s
+  Textualize__rich-3943                      17.82s  valid
+    429, retrying in 7s
+  psf__black-4629                              8.6s  valid
+    429, retrying in 8s
+  psf__black-4625                             9.63s  valid
+    429, retrying in 12s
+  psf__black-4642                            13.72s  valid
+    429, retrying in 11s
+  psf__black-4733                            12.59s  valid
+    429, retrying in 5s
+  psf__black-4740                             7.47s  valid
+    429, retrying in 7s
+  psf__black-5328                             8.87s  valid
+    429, retrying in 7s
+  psf__black-5474                             9.05s  valid
+    429, retrying in 8s
+  psf__black-5541                             9.83s  valid
+    429, retrying in 9s
+  psf__black-5460                            10.85s  valid
+    429, retrying in 7s
+  psf__black-4730                             8.67s  valid
+    429, retrying in 6s
+  psf__black-5397                             7.92s  valid
+    429, retrying in 11s
+  psf__black-5187                             12.6s  valid
+    429, retrying in 11s
+  pydantic__pydantic-12543                   12.85s  valid
+    429, retrying in 17s
+  pydantic__pydantic-13077                   18.78s  valid
+    429, retrying in 16s
+  pydantic__pydantic-13450                   17.92s  valid
+    429, retrying in 9s
+  pydantic__pydantic-12576                   11.05s  valid
+    429, retrying in 14s
+  pydantic__pydantic-11454                   15.67s  valid
+    429, retrying in 13s
+  pydantic__pydantic-12492                   14.65s  valid
+    429, retrying in 13s
+  pydantic__pydantic-12845                   14.85s  valid
+    429, retrying in 18s
+  pydantic__pydantic-12754                   19.65s  valid
+    429, retrying in 16s
+  pydantic__pydantic-13716                   18.33s  valid
+    429, retrying in 12s
+  pydantic__pydantic-12446                   14.03s  valid
+    429, retrying in 14s
+  pydantic__pydantic-12521                   16.18s  valid
+    429, retrying in 12s
+  pydantic__pydantic-12813                   13.72s  valid
+    429, retrying in 9s
+  pytest-dev__pytest-14492                   10.75s  valid
+    429, retrying in 9s
+  pytest-dev__pytest-13895                   11.16s  valid
+    429, retrying in 6s
+  pytest-dev__pytest-13885                    8.29s  valid
+    429, retrying in 12s
+  pytest-dev__pytest-14619                   13.62s  valid
+    429, retrying in 6s
+  pytest-dev__pytest-13893                    7.88s  valid
+    429, retrying in 19s
+  pytest-dev__pytest-14161                   20.69s  valid
+    429, retrying in 20s
+  pytest-dev__pytest-14700                   21.81s  valid
+    429, retrying in 12s
+  pytest-dev__pytest-15005                   13.62s  valid
+    429, retrying in 7s
+  pytest-dev__pytest-14456                     8.5s  valid
+    429, retrying in 19s
+  pytest-dev__pytest-13910                   20.68s  valid
+    429, retrying in 9s
+  pytest-dev__pytest-14638                   10.55s  valid
+    429, retrying in 9s
+  pytest-dev__pytest-13431                   10.55s  valid

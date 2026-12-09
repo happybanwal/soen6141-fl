@@ -1,0 +1,162 @@
+nohup: ignoring input
+[1/126] matplotlib__matplotlib-32174               groq:openai/gpt-oss-20b          baseline      run1   1.0s
+[2/126] matplotlib__matplotlib-32174               groq:qwen/qwen3.8-27b            baseline      run1   2.0s
+[3/126] matplotlib__matplotlib-32217               groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[4/126] matplotlib__matplotlib-32217               groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[5/126] matplotlib__matplotlib-32133               groq:openai/gpt-oss-20b          baseline      run1   6.5s
+[6/126] matplotlib__matplotlib-32133               groq:qwen/qwen3.8-27b            baseline      run1   1.0s
+    groq 429, waiting 53s
+[7/126] matplotlib__matplotlib-32105               groq:openai/gpt-oss-20b          baseline      run1  56.9s
+[8/126] matplotlib__matplotlib-32105               groq:qwen/qwen3.8-27b            baseline      run1   1.7s
+[9/126] matplotlib__matplotlib-32127               groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[10/126] matplotlib__matplotlib-32127               groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[11/126] pandas-dev__pandas-62601                   groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[12/126] pandas-dev__pandas-62601                   groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[13/126] pandas-dev__pandas-70256                   groq:openai/gpt-oss-20b          baseline      run1   2.8s
+[14/126] pandas-dev__pandas-70256                   groq:qwen/qwen3.8-27b            baseline      run1   2.3s
+[15/126] pandas-dev__pandas-71298                   groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[16/126] pandas-dev__pandas-71298                   groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+    groq 429, waiting 23s
+    groq 429, waiting 26s
+[17/126] pandas-dev__pandas-71173                   groq:openai/gpt-oss-20b          baseline      run1  56.8s
+[18/126] pandas-dev__pandas-71173                   groq:qwen/qwen3.8-27b            baseline      run1   0.6s
+    groq 429, waiting 19s
+[19/126] pandas-dev__pandas-62937                   groq:openai/gpt-oss-20b          baseline      run1  23.6s
+[20/126] pandas-dev__pandas-62937                   groq:qwen/qwen3.8-27b            baseline      run1   1.6s
+    groq 429, waiting 30s
+[21/126] pandas-dev__pandas-63901                   groq:openai/gpt-oss-20b          baseline      run1  34.5s
+[22/126] pandas-dev__pandas-63901                   groq:qwen/qwen3.8-27b            baseline      run1   1.5s
+[23/126] pandas-dev__pandas-71022                   groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[24/126] pandas-dev__pandas-71022                   groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[25/126] pandas-dev__pandas-71743                   groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[26/126] pandas-dev__pandas-71743                   groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+    groq 429, waiting 9s
+[27/126] psf__black-5536                            groq:openai/gpt-oss-20b          baseline      run1  12.6s
+[28/126] psf__black-5536                            groq:qwen/qwen3.8-27b            baseline      run1   2.5s
+    groq 429, waiting 26s
+[29/126] psf__black-5225                            groq:openai/gpt-oss-20b          baseline      run1  31.1s
+[30/126] psf__black-5225                            groq:qwen/qwen3.8-27b            baseline      run1   1.1s
+    groq 429, waiting 9s
+[31/126] psf__black-4672                            groq:openai/gpt-oss-20b          baseline      run1  12.8s
+[32/126] psf__black-4672                            groq:qwen/qwen3.8-27b            baseline      run1   1.9s
+    groq 429, waiting 15s
+[33/126] psf__black-4632                            groq:openai/gpt-oss-20b          baseline      run1  19.8s
+[34/126] psf__black-4632                            groq:qwen/qwen3.8-27b            baseline      run1   1.4s
+[35/126] psf__black-4783                            groq:openai/gpt-oss-20b          baseline      run1   3.4s
+[36/126] psf__black-4783                            groq:qwen/qwen3.8-27b            baseline      run1   1.5s
+    groq 429, waiting 1s
+    groq 429, waiting 15s
+[37/126] psf__black-5378                            groq:openai/gpt-oss-20b          baseline      run1  21.7s
+[38/126] psf__black-5378                            groq:qwen/qwen3.8-27b            baseline      run1   2.3s
+[39/126] psf__black-4963                            groq:openai/gpt-oss-20b          baseline      run1   3.5s
+[40/126] psf__black-4963                            groq:qwen/qwen3.8-27b            baseline      run1   2.2s
+    groq 429, waiting 14s
+[41/126] psf__black-4880                            groq:openai/gpt-oss-20b          baseline      run1  19.4s
+[42/126] psf__black-4880                            groq:qwen/qwen3.8-27b            baseline      run1   1.2s
+    groq 429, waiting 5s
+    groq 429, waiting 15s
+[43/126] psf__black-5488                            groq:openai/gpt-oss-20b          baseline      run1  24.6s
+[44/126] psf__black-5488                            groq:qwen/qwen3.8-27b            baseline      run1   2.0s
+[45/126] psf__black-4669                            groq:openai/gpt-oss-20b          baseline      run1   3.6s
+[46/126] psf__black-4669                            groq:qwen/qwen3.8-27b            baseline      run1   1.4s
+    groq 429, waiting 21s
+[47/126] psf__black-4980                            groq:openai/gpt-oss-20b          baseline      run1  26.3s
+[48/126] psf__black-4980                            groq:qwen/qwen3.8-27b            baseline      run1   1.5s
+[49/126] psf__black-4609                            groq:openai/gpt-oss-20b          baseline      run1   5.8s
+[50/126] psf__black-4609                            groq:qwen/qwen3.8-27b            baseline      run1   0.4s
+    groq 429, waiting 18s
+    groq 429, waiting 1s
+[51/126] pydantic__pydantic-13318                   groq:openai/gpt-oss-20b          baseline      run1  24.4s
+[52/126] pydantic__pydantic-13318                   groq:qwen/qwen3.8-27b            baseline      run1   2.4s
+    groq 429, waiting 27s
+[53/126] pydantic__pydantic-13713                   groq:openai/gpt-oss-20b          baseline      run1  31.3s
+[54/126] pydantic__pydantic-13713                   groq:qwen/qwen3.8-27b            baseline      run1   2.0s
+    groq 429, waiting 13s
+[55/126] pydantic__pydantic-13664                   groq:openai/gpt-oss-20b          baseline      run1  16.9s
+[56/126] pydantic__pydantic-13664                   groq:qwen/qwen3.8-27b            baseline      run1   2.5s
+    groq 429, waiting 11s
+[57/126] pydantic__pydantic-13857                   groq:openai/gpt-oss-20b          baseline      run1  14.1s
+[58/126] pydantic__pydantic-13857                   groq:qwen/qwen3.8-27b            baseline      run1   2.9s
+[59/126] pytest-dev__pytest-14864                   groq:openai/gpt-oss-20b          baseline      run1   2.3s
+[60/126] pytest-dev__pytest-14864                   groq:qwen/qwen3.8-27b            baseline      run1   2.7s
+    groq 429, waiting 19s
+    groq 429, waiting 6s
+[61/126] pytest-dev__pytest-13784                   groq:openai/gpt-oss-20b          baseline      run1  31.0s
+[62/126] pytest-dev__pytest-13784                   groq:qwen/qwen3.8-27b            baseline      run1   1.1s
+[63/126] pytest-dev__pytest-14377                   groq:openai/gpt-oss-20b          baseline      run1   3.4s
+[64/126] pytest-dev__pytest-14377                   groq:qwen/qwen3.8-27b            baseline      run1   1.6s
+    groq 429, waiting 13s
+    groq 429, waiting 16s
+[65/126] pytest-dev__pytest-13904                   groq:openai/gpt-oss-20b          baseline      run1  34.4s
+[66/126] pytest-dev__pytest-13904                   groq:qwen/qwen3.8-27b            baseline      run1   1.6s
+[67/126] pytest-dev__pytest-15172                   groq:openai/gpt-oss-20b          baseline      run1   2.9s
+[68/126] pytest-dev__pytest-15172                   groq:qwen/qwen3.8-27b            baseline      run1   2.3s
+    groq 429, waiting 4s
+    groq 429, waiting 15s
+[69/126] pytest-dev__pytest-13946                   groq:openai/gpt-oss-20b          baseline      run1  23.8s
+[70/126] pytest-dev__pytest-13946                   groq:qwen/qwen3.8-27b            baseline      run1   2.2s
+[71/126] pytest-dev__pytest-13865                   groq:openai/gpt-oss-20b          baseline      run1   6.8s
+[72/126] pytest-dev__pytest-13865                   groq:qwen/qwen3.8-27b            baseline      run1   1.1s
+    groq 429, waiting 30s
+[73/126] pytest-dev__pytest-14392                   groq:openai/gpt-oss-20b          baseline      run1  33.5s
+[74/126] pytest-dev__pytest-14392                   groq:qwen/qwen3.8-27b            baseline      run1   1.8s
+    groq 429, waiting 14s
+[75/126] pytest-dev__pytest-14909                   groq:openai/gpt-oss-20b          baseline      run1  18.3s
+[76/126] pytest-dev__pytest-14909                   groq:qwen/qwen3.8-27b            baseline      run1   2.0s
+    groq 429, waiting 1s
+    groq 429, waiting 10s
+[77/126] pytest-dev__pytest-14953                   groq:openai/gpt-oss-20b          baseline      run1  17.2s
+[78/126] pytest-dev__pytest-14953                   groq:qwen/qwen3.8-27b            baseline      run1   1.5s
+    groq 429, waiting 12s
+[79/126] pytest-dev__pytest-14808                   groq:openai/gpt-oss-20b          baseline      run1  15.9s
+[80/126] pytest-dev__pytest-14808                   groq:qwen/qwen3.8-27b            baseline      run1   2.2s
+[81/126] pytest-dev__pytest-15132                   groq:openai/gpt-oss-20b          baseline      run1   4.6s
+[82/126] pytest-dev__pytest-15132                   groq:qwen/qwen3.8-27b            baseline      run1   0.4s
+    groq 429, waiting 14s
+    groq 429, waiting 23s
+[83/126] python-poetry__poetry-10395                groq:openai/gpt-oss-20b          baseline      run1  42.9s
+[84/126] python-poetry__poetry-10395                groq:qwen/qwen3.8-27b            baseline      run1   1.6s
+    groq 429, waiting 18s
+[85/126] python-poetry__poetry-10425                groq:openai/gpt-oss-20b          baseline      run1  25.6s
+[86/126] python-poetry__poetry-10425                groq:qwen/qwen3.8-27b            baseline      run1   1.0s
+[87/126] python-poetry__poetry-10584                groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[88/126] python-poetry__poetry-10584                groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[89/126] python-poetry__poetry-10632                groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[90/126] python-poetry__poetry-10632                groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+    groq 429, waiting 43s
+[91/126] python-poetry__poetry-10553                groq:openai/gpt-oss-20b          baseline      run1  49.2s
+[92/126] python-poetry__poetry-10553                groq:qwen/qwen3.8-27b            baseline      run1   1.2s
+[93/126] python-poetry__poetry-10434                groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[94/126] python-poetry__poetry-10434                groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[95/126] python-poetry__poetry-10830                groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[96/126] python-poetry__poetry-10830                groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[97/126] python-poetry__poetry-10314                groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[98/126] python-poetry__poetry-10314                groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[99/126] python-poetry__poetry-10481                groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[100/126] python-poetry__poetry-10481                groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[101/126] python-poetry__poetry-10974                groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[102/126] python-poetry__poetry-10974                groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[103/126] python-poetry__poetry-10447                groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[104/126] python-poetry__poetry-10447                groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[105/126] python-poetry__poetry-10226                groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[106/126] python-poetry__poetry-10226                groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[107/126] scikit-learn__scikit-learn-34639           groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[108/126] scikit-learn__scikit-learn-34639           groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[109/126] scikit-learn__scikit-learn-34822           groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[110/126] scikit-learn__scikit-learn-34822           groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[111/126] sympy__sympy-30710                         groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[112/126] sympy__sympy-30710                         groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[113/126] sympy__sympy-29832                         groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[114/126] sympy__sympy-29832                         groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[115/126] sympy__sympy-30507                         groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[116/126] sympy__sympy-30507                         groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[117/126] sympy__sympy-30588                         groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[118/126] sympy__sympy-30588                         groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[119/126] sympy__sympy-30330                         groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[120/126] sympy__sympy-30330                         groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[121/126] sympy__sympy-30770                         groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[122/126] sympy__sympy-30770                         groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[123/126] sympy__sympy-30272                         groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[124/126] sympy__sympy-30272                         groq:qwen/qwen3.8-27b            baseline      run1   0.0s
+[125/126] sympy__sympy-30395                         groq:openai/gpt-oss-20b          baseline      run1   0.0s
+[126/126] sympy__sympy-30395                         groq:qwen/qwen3.8-27b            baseline      run1   0.0s
